@@ -1,36 +1,36 @@
 {
-  "data": "2026-11-29",
-  "apertura": "Buongiorno. Oggi è domenica ventinove novembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
+  "data": "2026-11-30",
+  "apertura": "Buongiorno. Oggi è lunedì trenta novembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
   "notizie": [
     {
       "etichetta": "Prima notizia.",
-      "titolo": "Ucraina, almeno dieci morti negli attacchi russi e raffinerie colpite in Russia.",
-      "testo": "Sabato le autorità ucraine hanno riferito di almeno dieci civili uccisi dagli attacchi russi. Sette persone sono morte a Nizhyn, nella regione di Chernihiv, dove venerdì pomeriggio è stata colpita un'azienda. A Kiev è morta una donna ed è stata colpita un'infrastruttura critica. Il sindaco ha avvertito di possibili interruzioni di acqua ed elettricità. L'Ucraina ha dichiarato di aver colpito una raffineria nella regione russa di Rostov e due impianti petroliferi. Mosca afferma di aver abbattuto milleduecentoquarantasei droni ucraini in una notte. È uno dei numeri più alti dall'inizio della guerra. Kiev sostiene inoltre di aver colpito a Berdyansk una base dell'unità russa di droni Rubicon."
+      "titolo": "Arabia Saudita e Yemen, raid sul porto di Ras Isa e truppe pakistane a Riad.",
+      "testo": "Domenica la coalizione a guida saudita ha dichiarato di aver distrutto ventiquattro obiettivi degli Houthi nello Yemen. Cinque si trovavano nel porto di Ras Isa, sul Mar Rosso. Prima dei raid la coalizione aveva invitato i civili a lasciare il porto. Gli Houthi hanno risposto che colpiranno Gedda e tutti i porti sauditi sul Mar Rosso. Nello stesso giorno il Pakistan ha annunciato l'invio di truppe per rafforzare le difese saudite. È il primo dispiegamento noto dopo l'accordo di difesa firmato ad agosto con Arabia Saudita e Turchia. Un dirigente Houthi ha riferito di una proposta di tregua trasmessa a Riad tramite l'Oman. L'Arabia Saudita non ha commentato."
     },
     {
       "etichetta": "Seconda notizia.",
-      "titolo": "Arabia Saudita e Yemen, sei missili intercettati e nuovi raid su Sanaa.",
-      "testo": "Sabato la coalizione a guida saudita ha dichiarato di aver intercettato sei missili lanciati dagli Houthi. Cinque erano balistici e uno da crociera. Erano diretti verso Riad, il sud del paese e la località di Al Shuqaiq, sul Mar Rosso. Secondo la coalizione, i detriti non hanno causato vittime civili. Nella stessa giornata i raid della coalizione hanno colpito Sanaa e altre province dello Yemen. Gli scambi di attacchi tra le due parti proseguono da settimane."
+      "titolo": "Ucraina, nuovi attacchi mortali e apertura di Kiev a una tregua sul fronte attuale.",
+      "testo": "Domenica gli attacchi tra Ucraina e Russia hanno ucciso almeno sei persone, secondo le autorità locali. I feriti sono più di venti. A Zaporizhzhia una ragazza di quattordici anni è stata estratta viva dalle macerie. Sua madre è morta. Mosca afferma di aver abbattuto millediciassette droni ucraini in una notte. In un'intervista ad Al Jazeera il presidente Volodymyr Zelensky si è detto pronto a fermare i combattimenti lungo la linea attuale. Il presidente degli Stati Uniti Donald Trump ha definito questa posizione un progresso. Il Cremlino non ha risposto direttamente alla proposta."
     },
     {
       "etichetta": "Terza notizia.",
-      "titolo": "Stretto di Hormuz, l'Iran annuncia una petroliera in fiamme dopo l'urto con una mina.",
-      "testo": "Nelle prime ore di domenica l'esercito iraniano ha riferito che una petroliera ha preso fuoco nello Stretto di Hormuz. Secondo Teheran, la nave ha urtato una mina navale. Tre petroliere sarebbero entrate in un'area vietata con i sistemi di identificazione spenti. Le altre due sono tornate indietro. Questa notizia è confermata da una sola fonte primaria e non ha verifiche indipendenti. Venerdì i Guardiani della rivoluzione avevano riferito un episodio simile. Lo stesso giorno il comandante della marina iraniana aveva annunciato operazioni per rompere il blocco navale degli Stati Uniti. Giovedì le forze statunitensi avevano messo fuori uso un mercantile partito da un porto iraniano."
+      "titolo": "Stretto di Hormuz, gli Stati Uniti distruggono un drone marino iraniano.",
+      "testo": "Domenica sera il Comando centrale degli Stati Uniti ha annunciato la distruzione di un drone marino iraniano nello Stretto di Hormuz. Secondo il comando, il mezzo era dei Guardiani della rivoluzione e stava per posare mine. Un aereo militare lo ha colpito prima che le mine fossero rilasciate. Il comando afferma che le principali rotte di transito restano libere. Nella stessa giornata il comandante dell'esercito iraniano ha detto che lo stretto resterà chiuso. La riapertura dipende, secondo Teheran, dall'accoglimento delle sue condizioni."
     },
     {
       "etichetta": "Quarta notizia.",
-      "titolo": "Myanmar, almeno trenta morti nei raid aerei, colpito un luogo di nozze.",
-      "testo": "Sabato i raid aerei dell'esercito del Myanmar hanno ucciso almeno trenta persone, secondo testimoni e organizzazioni locali. A Moe Bye, nel nord-est, una bomba ha colpito un luogo dove si preparava un matrimonio tra due sfollati. Un'organizzazione di soccorso locale conta ventuno morti, tra cui cinque bambini. I feriti sono più di quaranta. Nello Stato occidentale di Rakhine un raid su un mercato a Mrauk-U ha ucciso nove persone. I militari non hanno commentato. Il diciannove novembre la Corte internazionale di giustizia aveva stabilito che il Myanmar ha commesso genocidio contro i Rohingya."
+      "titolo": "Gaza, Israele approva un primo ingresso della forza internazionale.",
+      "testo": "Domenica il governo israeliano ha approvato l'ingresso a Gaza di un primo contingente pilota della Forza internazionale di stabilizzazione. Lo ha annunciato il ministero degli Esteri. Secondo Israele, la missione ha il solo scopo di disarmare Hamas. Non sono stati indicati né la data né i paesi che forniranno i soldati. Il ministro Itamar Ben-Gvir è stato l'unico a votare contro. Hamas ha chiesto che Israele rispetti prima gli impegni del cessate il fuoco."
     },
     {
       "etichetta": "Quinta notizia.",
-      "titolo": "Taiwan, l'opposizione conserva Taipei ma il partito di governo avanza.",
-      "testo": "Sabato alle elezioni locali di Taiwan il sindaco di Taipei Chiang Wan-an è stato rieletto. Appartiene al Kuomintang, il principale partito di opposizione. Il Partito progressista democratico del presidente Lai Ching-te ha conquistato Taichung, la seconda città del paese. Secondo i conteggi provvisori ha ottenuto nove o dieci amministrazioni su ventidue. Nel duemilaventidue ne aveva vinte cinque. I risultati non sono ancora ufficiali e in una contea potrebbe esserci un riconteggio. Secondo l'agenzia taiwanese Central News Agency, è passato anche il referendum a favore dell'energia nucleare."
+      "titolo": "Corea del Nord, Kim Jong-un in visita di Stato in Cina.",
+      "testo": "Lunedì le agenzie di Stato di Corea del Nord e Cina hanno annunciato una visita di Kim Jong-un in Cina. Il viaggio avviene su invito del presidente Xi Jinping. Pechino la definisce una visita di Stato. Le date ufficiali non sono state comunicate. Secondo i servizi di intelligence sudcoreani, Kim parte oggi in treno e rientrerà giovedì. L'incontro precede il vertice del G venti di dicembre, dove Xi dovrebbe vedere Donald Trump."
     },
     {
       "etichetta": "Sesta notizia.",
-      "titolo": "Gaza, uccisi due addetti di Medici Senza Frontiere.",
-      "testo": "Medici Senza Frontiere ha denunciato che un attacco israeliano ha ucciso due suoi addetti alla sorveglianza davanti a una clinica di Gaza City. L'organizzazione afferma che i due erano disarmati e che la posizione della struttura era nota all'esercito. L'esercito israeliano ha confermato l'attacco e sostiene che i due fossero membri di Hamas. Medici Senza Frontiere respinge l'accusa. Le attività della clinica sono state sospese. Il direttore dell'Organizzazione mondiale della sanità ha condannato l'attacco. Secondo l'organizzazione, i suoi operatori uccisi a Gaza sono ora diciassette."
+      "titolo": "Sudan, quattordici civili uccisi da due attacchi con droni nel Kordofan occidentale.",
+      "testo": "Domenica due attacchi con droni hanno ucciso quattordici civili nello Stato sudanese del Kordofan occidentale. Lo riferiscono organizzazioni locali per i diritti. Otto persone sono morte su un veicolo diretto a un mercato. Altre sei sono morte in un ristorante nella zona di Al-Khuwairat. Un osservatorio locale attribuisce gli attacchi all'esercito sudanese. Una fonte militare ha negato che l'esercito colpisca i civili. I bilanci non hanno verifiche indipendenti."
     }
   ],
   "chiusura": "Questo era il brief di oggi su conflitti e geopolitica. Buona giornata."
