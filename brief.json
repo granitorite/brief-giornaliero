@@ -1,36 +1,36 @@
 {
-  "data": "2026-11-30",
-  "apertura": "Buongiorno. Oggi è lunedì trenta novembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
+  "data": "2026-12-01",
+  "apertura": "Buongiorno. Oggi è martedì primo dicembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
   "notizie": [
     {
       "etichetta": "Prima notizia.",
-      "titolo": "Arabia Saudita e Yemen, raid sul porto di Ras Isa e truppe pakistane a Riad.",
-      "testo": "Domenica la coalizione a guida saudita ha dichiarato di aver distrutto ventiquattro obiettivi degli Houthi nello Yemen. Cinque si trovavano nel porto di Ras Isa, sul Mar Rosso. Prima dei raid la coalizione aveva invitato i civili a lasciare il porto. Gli Houthi hanno risposto che colpiranno Gedda e tutti i porti sauditi sul Mar Rosso. Nello stesso giorno il Pakistan ha annunciato l'invio di truppe per rafforzare le difese saudite. È il primo dispiegamento noto dopo l'accordo di difesa firmato ad agosto con Arabia Saudita e Turchia. Un dirigente Houthi ha riferito di una proposta di tregua trasmessa a Riad tramite l'Oman. L'Arabia Saudita non ha commentato."
+      "titolo": "Arabia Saudita e Yemen, missili Houthi verso Riad e oltre trecentosettantamila sfollati.",
+      "testo": "Martedì la coalizione a guida saudita ha dichiarato di aver intercettato due missili da crociera e alcuni droni diretti verso Riad. Li avevano lanciati gli Houthi dallo Yemen. Lunedì un drone Houthi aveva colpito un impianto di gas a Khamis Mushait, nel sud ovest saudita. La coalizione parla di un incendio limitato e di nessun ferito. Gli Houthi hanno rivendicato l'attacco come risposta ai raid sauditi nello Yemen. Secondo il Programma alimentare mondiale, i combattimenti nello Yemen hanno causato oltre trecentosettantamila sfollati."
     },
     {
       "etichetta": "Seconda notizia.",
-      "titolo": "Ucraina, nuovi attacchi mortali e apertura di Kiev a una tregua sul fronte attuale.",
-      "testo": "Domenica gli attacchi tra Ucraina e Russia hanno ucciso almeno sei persone, secondo le autorità locali. I feriti sono più di venti. A Zaporizhzhia una ragazza di quattordici anni è stata estratta viva dalle macerie. Sua madre è morta. Mosca afferma di aver abbattuto millediciassette droni ucraini in una notte. In un'intervista ad Al Jazeera il presidente Volodymyr Zelensky si è detto pronto a fermare i combattimenti lungo la linea attuale. Il presidente degli Stati Uniti Donald Trump ha definito questa posizione un progresso. Il Cremlino non ha risposto direttamente alla proposta."
+      "titolo": "Iran, Trump frena un nuovo attacco israeliano.",
+      "testo": "Lunedì il presidente degli Stati Uniti Donald Trump ha detto di non aver autorizzato un nuovo attacco israeliano contro l'Iran. In un'intervista alla testata Axios ha spiegato che Israele deve prima avere un nuovo governo. Il primo ministro Benjamin Netanyahu guida un esecutivo provvisorio dopo le elezioni di ottobre. Secondo fonti israeliane citate da Axios, Netanyahu aveva chiesto di riprendere i raid. Secondo l'agenzia Associated Press, Netanyahu ha sospeso i piani per un attacco previsto questa settimana. L'ufficio di Netanyahu ha definito false le notizie su una sua richiesta di raid immediati durante un colloquio con il rivale Gadi Eisenkot."
     },
     {
       "etichetta": "Terza notizia.",
-      "titolo": "Stretto di Hormuz, gli Stati Uniti distruggono un drone marino iraniano.",
-      "testo": "Domenica sera il Comando centrale degli Stati Uniti ha annunciato la distruzione di un drone marino iraniano nello Stretto di Hormuz. Secondo il comando, il mezzo era dei Guardiani della rivoluzione e stava per posare mine. Un aereo militare lo ha colpito prima che le mine fossero rilasciate. Il comando afferma che le principali rotte di transito restano libere. Nella stessa giornata il comandante dell'esercito iraniano ha detto che lo stretto resterà chiuso. La riapertura dipende, secondo Teheran, dall'accoglimento delle sue condizioni."
+      "titolo": "Stretto di Hormuz, l'Iran rivendica nuove mine e dice di voler superare il blocco navale.",
+      "testo": "Lunedì i Guardiani della rivoluzione iraniani hanno dichiarato che un'altra petroliera ha urtato una mina nello Stretto di Hormuz. Secondo il comunicato, la nave è stata abbandonata dopo un'esplosione e un incendio vicino all'isola di Ghanam. Non ci sono verifiche indipendenti. L'ente britannico per la sicurezza marittima ha segnalato tre attacchi a navi tra venerdì e sabato. Il segretario del Consiglio supremo di sicurezza nazionale iraniano, Mohsen Rezaei, ha parlato del blocco navale statunitense all'emittente CNN. Ha detto che l'Iran ha iniziato ad applicare metodi per superarlo."
     },
     {
       "etichetta": "Quarta notizia.",
-      "titolo": "Gaza, Israele approva un primo ingresso della forza internazionale.",
-      "testo": "Domenica il governo israeliano ha approvato l'ingresso a Gaza di un primo contingente pilota della Forza internazionale di stabilizzazione. Lo ha annunciato il ministero degli Esteri. Secondo Israele, la missione ha il solo scopo di disarmare Hamas. Non sono stati indicati né la data né i paesi che forniranno i soldati. Il ministro Itamar Ben-Gvir è stato l'unico a votare contro. Hamas ha chiesto che Israele rispetti prima gli impegni del cessate il fuoco."
+      "titolo": "Ucraina, Zelensky avverte di nuovi attacchi russi e riceve il comandante dell'Alleanza atlantica.",
+      "testo": "Lunedì il presidente ucraino Volodymyr Zelensky ha detto che la Russia prepara nuovi attacchi su vasta scala contro le città. Secondo l'intelligence ucraina potrebbero arrivare nelle prossime notti. Zelensky ha chiesto agli alleati altri missili per la difesa aerea. Lo stesso giorno ha incontrato a Kiev il generale statunitense Alexus Grynkewich, comandante supremo dell'Alleanza atlantica in Europa. Era presente anche una delegazione dell'Unione europea. Secondo Zelensky, le garanzie di sicurezza per l'Ucraina stanno prendendo una forma più concreta."
     },
     {
       "etichetta": "Quinta notizia.",
-      "titolo": "Corea del Nord, Kim Jong-un in visita di Stato in Cina.",
-      "testo": "Lunedì le agenzie di Stato di Corea del Nord e Cina hanno annunciato una visita di Kim Jong-un in Cina. Il viaggio avviene su invito del presidente Xi Jinping. Pechino la definisce una visita di Stato. Le date ufficiali non sono state comunicate. Secondo i servizi di intelligence sudcoreani, Kim parte oggi in treno e rientrerà giovedì. L'incontro precede il vertice del G venti di dicembre, dove Xi dovrebbe vedere Donald Trump."
+      "titolo": "Corea del Nord, Kim Jong-un arriva a Pechino per la visita di Stato.",
+      "testo": "Martedì il leader nordcoreano Kim Jong-un è arrivato a Pechino con il suo treno privato. Era partito da Pyongyang lunedì sera, secondo l'agenzia di Stato nordcoreana. Lo accompagna la ministra degli Esteri Choe Son-hui. La visita avviene su invito del presidente cinese Xi Jinping e dovrebbe durare fino a giovedì. È la prima visita di Stato di un leader nordcoreano in Cina dal millenovecentottantadue. Pechino ha annunciato una cerimonia di benvenuto, colloqui e un banchetto."
     },
     {
       "etichetta": "Sesta notizia.",
-      "titolo": "Sudan, quattordici civili uccisi da due attacchi con droni nel Kordofan occidentale.",
-      "testo": "Domenica due attacchi con droni hanno ucciso quattordici civili nello Stato sudanese del Kordofan occidentale. Lo riferiscono organizzazioni locali per i diritti. Otto persone sono morte su un veicolo diretto a un mercato. Altre sei sono morte in un ristorante nella zona di Al-Khuwairat. Un osservatorio locale attribuisce gli attacchi all'esercito sudanese. Una fonte militare ha negato che l'esercito colpisca i civili. I bilanci non hanno verifiche indipendenti."
+      "titolo": "Gaza, tre morti e richiamo a Israele e Hamas davanti alle Nazioni Unite.",
+      "testo": "Lunedì il fuoco israeliano ha ucciso tre persone a Gaza, secondo la protezione civile locale. Tra le vittime ci sono una donna e la nipote di tre anni, colpite a Khan Yunis. L'esercito israeliano afferma che un altro attacco aveva come obiettivo un membro di Hamas. Lo stesso giorno Nickolay Mladenov ha riferito al Consiglio di sicurezza delle Nazioni Unite. Mladenov è l'alto rappresentante per Gaza del Consiglio per la pace. Ha detto che i raid israeliani continuano quasi ogni giorno e che i civili ne pagano il prezzo. Ha chiesto a Hamas di lasciare gli ospedali e di fermare le attività armate."
     }
   ],
   "chiusura": "Questo era il brief di oggi su conflitti e geopolitica. Buona giornata."
