@@ -1,36 +1,36 @@
 {
-  "data": "2026-12-01",
-  "apertura": "Buongiorno. Oggi è martedì primo dicembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
+  "data": "2026-12-02",
+  "apertura": "Buongiorno. Oggi è mercoledì due dicembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
   "notizie": [
     {
       "etichetta": "Prima notizia.",
-      "titolo": "Arabia Saudita e Yemen, missili Houthi verso Riad e oltre trecentosettantamila sfollati.",
-      "testo": "Martedì la coalizione a guida saudita ha dichiarato di aver intercettato due missili da crociera e alcuni droni diretti verso Riad. Li avevano lanciati gli Houthi dallo Yemen. Lunedì un drone Houthi aveva colpito un impianto di gas a Khamis Mushait, nel sud ovest saudita. La coalizione parla di un incendio limitato e di nessun ferito. Gli Houthi hanno rivendicato l'attacco come risposta ai raid sauditi nello Yemen. Secondo il Programma alimentare mondiale, i combattimenti nello Yemen hanno causato oltre trecentosettantamila sfollati."
+      "titolo": "Ucraina, attacco russo in pieno giorno su Kiev e residenza britannica danneggiata.",
+      "testo": "Martedì la Russia ha colpito Kiev e altre città ucraine con missili e droni in pieno giorno. Secondo il presidente Volodymyr Zelensky, sono stati lanciati quattro missili balistici e trentasei missili da crociera. I droni erano quasi cento. Almeno cinque persone sono morte nella capitale. I feriti sono almeno cinquantotto, secondo il sindaco. Un'altra persona è morta a Zaporizhzhia. Nove regioni hanno subito interruzioni di corrente. Frammenti di un drone hanno danneggiato la residenza dell'ambasciatore britannico, senza causare feriti. Londra ha convocato l'incaricato d'affari russo."
     },
     {
       "etichetta": "Seconda notizia.",
-      "titolo": "Iran, Trump frena un nuovo attacco israeliano.",
-      "testo": "Lunedì il presidente degli Stati Uniti Donald Trump ha detto di non aver autorizzato un nuovo attacco israeliano contro l'Iran. In un'intervista alla testata Axios ha spiegato che Israele deve prima avere un nuovo governo. Il primo ministro Benjamin Netanyahu guida un esecutivo provvisorio dopo le elezioni di ottobre. Secondo fonti israeliane citate da Axios, Netanyahu aveva chiesto di riprendere i raid. Secondo l'agenzia Associated Press, Netanyahu ha sospeso i piani per un attacco previsto questa settimana. L'ufficio di Netanyahu ha definito false le notizie su una sua richiesta di raid immediati durante un colloquio con il rivale Gadi Eisenkot."
+      "titolo": "Iran, Teheran minaccia le esportazioni di petrolio del Golfo e Trump esclude un accordo.",
+      "testo": "Martedì il presidente del parlamento iraniano Mohammad Bagher Ghalibaf ha tenuto una conferenza stampa a Teheran. Ghalibaf è anche il capo negoziatore dell'Iran. Ha detto che nessuno potrà esportare petrolio dal Golfo se il blocco navale statunitense impedirà di farlo all'Iran. Secondo Teheran, lo Stretto di Hormuz può riaprire in due giorni se Washington accetta sette condizioni. Tra queste ci sono la fine del blocco e la revoca delle sanzioni. Lo stesso giorno il presidente Donald Trump ha detto che gli Stati Uniti non cercano più un accordo con l'Iran. Ha aggiunto che per ora un'azione militare non è necessaria. Le dichiarazioni di Ghalibaf sono confermate da una sola fonte primaria."
     },
     {
       "etichetta": "Terza notizia.",
-      "titolo": "Stretto di Hormuz, l'Iran rivendica nuove mine e dice di voler superare il blocco navale.",
-      "testo": "Lunedì i Guardiani della rivoluzione iraniani hanno dichiarato che un'altra petroliera ha urtato una mina nello Stretto di Hormuz. Secondo il comunicato, la nave è stata abbandonata dopo un'esplosione e un incendio vicino all'isola di Ghanam. Non ci sono verifiche indipendenti. L'ente britannico per la sicurezza marittima ha segnalato tre attacchi a navi tra venerdì e sabato. Il segretario del Consiglio supremo di sicurezza nazionale iraniano, Mohsen Rezaei, ha parlato del blocco navale statunitense all'emittente CNN. Ha detto che l'Iran ha iniziato ad applicare metodi per superarlo."
+      "titolo": "Yemen, sessanta soldati uccisi da missili Houthi oltre il confine saudita.",
+      "testo": "Nella notte tra lunedì e martedì alcuni missili degli Houthi hanno colpito un'unità militare yemenita in territorio saudita. L'attacco è avvenuto nel villaggio di Al Thuwaylah, vicino al confine. I morti sono almeno sessanta e i feriti oltre centocinquanta. Lo hanno riferito tre fonti militari yemenite all'agenzia France-Presse. Questo bilancio è confermato da una sola fonte primaria. Nelle stesse ore nuovi raid hanno colpito Sanaa, la capitale controllata dagli Houthi. Il governo yemenita afferma di aver attaccato posizioni Houthi anche a Marib e a Taiz."
     },
     {
       "etichetta": "Quarta notizia.",
-      "titolo": "Ucraina, Zelensky avverte di nuovi attacchi russi e riceve il comandante dell'Alleanza atlantica.",
-      "testo": "Lunedì il presidente ucraino Volodymyr Zelensky ha detto che la Russia prepara nuovi attacchi su vasta scala contro le città. Secondo l'intelligence ucraina potrebbero arrivare nelle prossime notti. Zelensky ha chiesto agli alleati altri missili per la difesa aerea. Lo stesso giorno ha incontrato a Kiev il generale statunitense Alexus Grynkewich, comandante supremo dell'Alleanza atlantica in Europa. Era presente anche una delegazione dell'Unione europea. Secondo Zelensky, le garanzie di sicurezza per l'Ucraina stanno prendendo una forma più concreta."
+      "titolo": "Corea del Nord e Cina, Kim e Xi annunciano nuove intese a Pechino.",
+      "testo": "Martedì il leader nordcoreano Kim Jong-un ha incontrato a Pechino il presidente cinese Xi Jinping, nella Grande Sala del Popolo. Mercoledì Xi ha dichiarato che i colloqui hanno prodotto accordi importanti. Le intese riguardano gli scambi ad alto livello, la cooperazione pratica e gli scambi culturali. Kim ha detto che i rapporti con la Cina sono il primo compito strategico del suo Paese. Xi ha chiesto di sviluppare le infrastrutture di confine e il commercio tra i due Paesi. Secondo l'intelligence sudcoreana, Kim dovrebbe rientrare giovedì."
     },
     {
       "etichetta": "Quinta notizia.",
-      "titolo": "Corea del Nord, Kim Jong-un arriva a Pechino per la visita di Stato.",
-      "testo": "Martedì il leader nordcoreano Kim Jong-un è arrivato a Pechino con il suo treno privato. Era partito da Pyongyang lunedì sera, secondo l'agenzia di Stato nordcoreana. Lo accompagna la ministra degli Esteri Choe Son-hui. La visita avviene su invito del presidente cinese Xi Jinping e dovrebbe durare fino a giovedì. È la prima visita di Stato di un leader nordcoreano in Cina dal millenovecentottantadue. Pechino ha annunciato una cerimonia di benvenuto, colloqui e un banchetto."
+      "titolo": "Libano, le Nazioni Unite accusano Israele e Hezbollah di crimini di guerra.",
+      "testo": "Martedì l'ufficio delle Nazioni Unite per i diritti umani ha pubblicato un rapporto sul conflitto in Libano. Il rapporto esamina il periodo dal due marzo al quindici giugno di quest'anno. Indica motivi ragionevoli per ritenere che Israele abbia commesso crimini di guerra. Alcune condotte potrebbero costituire crimini contro l'umanità, come il trasferimento forzato di centinaia di migliaia di civili. Secondo il rapporto, circa sessanta villaggi e ventitremila case sono stati distrutti. Anche Hezbollah è accusato di crimini di guerra per gli attacchi contro i civili nel nord di Israele. Israele ha respinto il rapporto e lo considera di parte."
     },
     {
       "etichetta": "Sesta notizia.",
-      "titolo": "Gaza, tre morti e richiamo a Israele e Hamas davanti alle Nazioni Unite.",
-      "testo": "Lunedì il fuoco israeliano ha ucciso tre persone a Gaza, secondo la protezione civile locale. Tra le vittime ci sono una donna e la nipote di tre anni, colpite a Khan Yunis. L'esercito israeliano afferma che un altro attacco aveva come obiettivo un membro di Hamas. Lo stesso giorno Nickolay Mladenov ha riferito al Consiglio di sicurezza delle Nazioni Unite. Mladenov è l'alto rappresentante per Gaza del Consiglio per la pace. Ha detto che i raid israeliani continuano quasi ogni giorno e che i civili ne pagano il prezzo. Ha chiesto a Hamas di lasciare gli ospedali e di fermare le attività armate."
+      "titolo": "Estonia, chiusi i valichi stradali con la Russia per almeno sei mesi.",
+      "testo": "Lunedì sera l'Estonia ha chiuso tutti i valichi stradali di confine con la Russia. La chiusura durerà almeno sei mesi. Il governo la motiva con un tentato sabotaggio contro un'azienda estone della difesa, che attribuisce a Mosca. Il Cremlino nega ogni coinvolgimento. Il ministero degli Esteri russo ha annunciato contromisure politiche e diplomatiche. Martedì il segretario generale dell'Alleanza atlantica Mark Rutte ha detto che l'Alleanza è più forte della Russia."
     }
   ],
   "chiusura": "Questo era il brief di oggi su conflitti e geopolitica. Buona giornata."
