@@ -1,36 +1,31 @@
 {
-  "data": "2026-12-03",
-  "apertura": "Buongiorno. Oggi è giovedì tre dicembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
+  "data": "2026-12-04",
+  "apertura": "Buongiorno. Oggi è venerdì quattro dicembre duemilaventisei. Oggi ci sono solo cinque sviluppi rilevanti su conflitti e geopolitica.",
   "notizie": [
     {
       "etichetta": "Prima notizia.",
-      "titolo": "Ucraina, secondo giorno di attacchi russi con almeno ventiquattro morti.",
-      "testo": "Mercoledì la Russia ha colpito di nuovo l'Ucraina, per il secondo giorno consecutivo. I morti sono almeno ventiquattro in tutto il Paese. Dieci persone sono morte a Kiev, colpita di giorno da droni a reazione. Nella capitale i feriti sono più di cinquanta. L'ambasciata tedesca è stata danneggiata. Un incendio è scoppiato vicino al teatro dell'Opera nazionale. A Kharkiv un missile ha colpito una stazione degli autobus e ha ucciso sei persone. Altre quattro persone sono morte a Zaporizhzhia. Otto regioni hanno subito interruzioni di corrente. Mosca afferma di aver abbattuto nella notte oltre ottocentocinquanta droni ucraini. Nella regione russa di Bryansk tre persone sono morte."
+      "titolo": "Ucraina, terzo giorno di attacchi russi, colpito un centro commerciale a Kiev.",
+      "testo": "Giovedì la Russia ha colpito l'Ucraina per il terzo giorno consecutivo. A Kiev un missile ha centrato un centro commerciale nel quartiere di Obolon. Nella capitale sono morte almeno cinque persone. Quattro si trovavano nel centro commerciale. Secondo le autorità ucraine, in tre giorni i civili uccisi sono più di trenta. La Germania ha convocato l'ambasciatore russo dopo i danni alla sua ambasciata. Anche la residenza dell'ambasciatore britannico è stata danneggiata. Mosca afferma di aver abbattuto nella notte novecentodiciotto droni ucraini. L'Ucraina dice di aver colpito una raffineria nella regione russa del Tatarstan. Il sindaco di Kiev ha proclamato per oggi una giornata di lutto."
     },
     {
       "etichetta": "Seconda notizia.",
-      "titolo": "Alleanza atlantica, nessuna intesa sull'abbattimento dei missili russi sopra l'Ucraina.",
-      "testo": "Mercoledì i ministri degli Esteri dell'Alleanza atlantica si sono riuniti a Bruxelles. La Polonia ha chiesto di valutare l'abbattimento dei missili russi diretti verso il territorio alleato, anche sopra l'Ucraina. Il mese scorso tre missili russi erano caduti in territorio polacco. Il segretario di Stato americano Marco Rubio ha detto che il rischio di un allargamento della guerra è cresciuto nelle ultime settimane. Ha aggiunto che ogni Paese ha il diritto di difendersi. Il segretario generale Mark Rutte ha dichiarato che sulla proposta polacca per ora non c'è consenso."
+      "titolo": "Russia, il Cremlino minaccia una risposta se la Polonia abbatterà missili sopra l'Ucraina.",
+      "testo": "Giovedì il portavoce del Cremlino Dmitry Peskov ha commentato la proposta polacca discussa nell'Alleanza atlantica. La Polonia vuole poter abbattere già sopra l'Ucraina i missili russi diretti verso il territorio alleato. Peskov ha definito questa ipotesi un passo di forte scontro. Ha detto che la Russia risponderebbe con azioni simmetriche. Non ha precisato quali. Mercoledì il segretario di Stato americano Marco Rubio si era mostrato aperto alla proposta. Nell'Alleanza per ora non c'è consenso. Il venti novembre tre missili russi erano caduti nella Polonia orientale."
     },
     {
       "etichetta": "Terza notizia.",
-      "titolo": "Arabia Saudita, detriti di un missile Houthi feriscono quattro persone a Riad.",
-      "testo": "Nella notte tra mercoledì e giovedì gli Houthi yemeniti hanno lanciato un missile da crociera contro Riad. La coalizione a guida saudita afferma di averlo intercettato e distrutto. I detriti sono caduti su un edificio per uffici. Quattro persone sono rimaste ferite, secondo la protezione civile saudita. Sono due cittadini sauditi e due egiziani. Gli Houthi non hanno commentato l'attacco. Il loro portavoce militare sostiene che mercoledì l'aviazione saudita ha compiuto centoventiquattro raid sullo Yemen. La coalizione non ha commentato questa cifra. La guerra civile in Yemen è ripresa a luglio."
+      "titolo": "Arabia Saudita, morti quattro ufficiali siriani, tra loro il comandante della marina.",
+      "testo": "Giovedì quattro ufficiali siriani sono morti in una base navale in Arabia Saudita. Tra loro c'è il comandante della marina siriana, il generale Mohammed al Saud. I ministeri della Difesa dei due Paesi parlano di un errore durante un'esercitazione congiunta. È stata aperta un'inchiesta comune. Secondo tre funzionari citati dall'agenzia Associated Press, la base è stata invece colpita dagli Houthi yemeniti. Gli Houthi non hanno rivendicato l'episodio. Il loro portavoce ha però riferito di attacchi contro due campi militari nel sud dell'Arabia Saudita. I militari siriani sono nel regno dopo un accordo di cooperazione firmato a novembre."
     },
     {
       "etichetta": "Quarta notizia.",
-      "titolo": "Sudan, gli Emirati Arabi Uniti lasciano il gruppo dei mediatori.",
-      "testo": "Mercoledì gli Emirati Arabi Uniti hanno annunciato l'uscita immediata dal gruppo di mediazione sul Sudan, chiamato Quad. Il gruppo comprende anche Stati Uniti, Arabia Saudita ed Egitto. Il ministero degli Esteri emiratino spiega che non c'è stato pieno accordo sulle sue priorità. Tra queste ci sono un cessate il fuoco immediato e una transizione guidata dai civili. Gli Emirati dicono che il loro impegno in Sudan sarà soltanto umanitario. Da Bruxelles Marco Rubio ha chiesto una tregua umanitaria di sessanta o novanta giorni. L'esercito sudanese accusa da tempo gli Emirati di sostenere le Forze di supporto rapido. Abu Dhabi lo nega."
+      "titolo": "Gaza, la forza internazionale prevede cinquecento militari entro sessanta giorni.",
+      "testo": "Giovedì il generale americano Jasper Jeffers ha illustrato i piani della Forza internazionale di stabilizzazione per Gaza. Jeffers comanda la forza, che ha un mandato delle Nazioni Unite. Ha detto che circa cinquecento militari potranno arrivare entro sessanta giorni. Il primo dispiegamento sarà a Rafah, nel sud della Striscia. I primi compiti saranno la sicurezza delle basi e delle strade. Jeffers non ha indicato tempi per il disarmo di Hamas. Nessun soldato americano entrerà a Gaza. Israele esclude ritiri prima del disarmo di Hamas."
     },
     {
       "etichetta": "Quinta notizia.",
-      "titolo": "Gaza, una tempesta allaga oltre ventimila tende di sfollati.",
-      "testo": "Tra martedì e mercoledì pioggia e vento forte hanno colpito la Striscia di Gaza. Più di ventimila tende di sfollati sono state allagate o danneggiate, secondo le autorità locali. L'ospedale Nasser di Khan Younis ha sospeso alcuni servizi a causa dell'acqua piovana. Un medico dell'ospedale Al Aqsa ha avvertito del rischio di un'epidemia di meningite. Secondo le Nazioni Unite, circa centocinquantamila tende attendono fuori da Gaza il via libera israeliano. Israele afferma di aver già fatto entrare più di centotremila tende."
-    },
-    {
-      "etichetta": "Sesta notizia.",
-      "titolo": "Cina e Giappone, Pechino annuncia pattugliamenti aerei sul Mar Cinese Orientale.",
-      "testo": "Mercoledì l'esercito cinese ha annunciato pattugliamenti aerei di prontezza al combattimento sul Mar Cinese Orientale. Li ha condotti il Comando del teatro orientale. Il portavoce Xu Chenghua li ha presentati come risposta ad azioni del Giappone che Pechino considera provocatorie. Non ha precisato di quali azioni si tratti. Secondo l'agenzia giapponese Jiji, è insolito che la Cina annunci un pattugliamento in quell'area nominando il Giappone."
+      "titolo": "Sudan, un drone colpisce una foresteria di operatori umanitari a Nyala.",
+      "testo": "Nella notte tra mercoledì e giovedì un drone ha colpito una foresteria umanitaria a Nyala, nel Darfur meridionale. All'interno c'era personale delle Nazioni Unite e di organizzazioni non governative. Le Nazioni Unite non segnalano vittime. Non hanno indicato i responsabili. La coordinatrice umanitaria Denise Brown ha ricordato che gli operatori non sono un obiettivo legittimo. Il segretario generale António Guterres ha chiesto di accertare le responsabilità e di fermare subito i combattimenti. In Sudan l'esercito e le Forze di supporto rapido combattono dall'aprile duemilaventitré."
     }
   ],
   "chiusura": "Questo era il brief di oggi su conflitti e geopolitica. Buona giornata."
