@@ -1,31 +1,36 @@
 {
-  "data": "2026-12-04",
-  "apertura": "Buongiorno. Oggi è venerdì quattro dicembre duemilaventisei. Oggi ci sono solo cinque sviluppi rilevanti su conflitti e geopolitica.",
+  "data": "2026-12-05",
+  "apertura": "Buongiorno. Oggi è sabato cinque dicembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
   "notizie": [
     {
       "etichetta": "Prima notizia.",
-      "titolo": "Ucraina, terzo giorno di attacchi russi, colpito un centro commerciale a Kiev.",
-      "testo": "Giovedì la Russia ha colpito l'Ucraina per il terzo giorno consecutivo. A Kiev un missile ha centrato un centro commerciale nel quartiere di Obolon. Nella capitale sono morte almeno cinque persone. Quattro si trovavano nel centro commerciale. Secondo le autorità ucraine, in tre giorni i civili uccisi sono più di trenta. La Germania ha convocato l'ambasciatore russo dopo i danni alla sua ambasciata. Anche la residenza dell'ambasciatore britannico è stata danneggiata. Mosca afferma di aver abbattuto nella notte novecentodiciotto droni ucraini. L'Ucraina dice di aver colpito una raffineria nella regione russa del Tatarstan. Il sindaco di Kiev ha proclamato per oggi una giornata di lutto."
+      "titolo": "Ucraina, missili balistici russi su Kiev, almeno due morti.",
+      "testo": "Venerdì sera la Russia ha colpito Kiev con missili balistici. Secondo l'amministrazione militare della città, sono morte almeno due persone. I feriti sono almeno undici. I missili hanno colpito edifici residenziali sulla riva orientale del fiume Dnipro. È il quarto giorno consecutivo di attacchi sulla capitale. Nella notte precedente droni ucraini avevano colpito la regione russa di Nizhny Novgorod. Kiev afferma di aver centrato una grande fabbrica di esplosivi e un arsenale militare."
     },
     {
       "etichetta": "Seconda notizia.",
-      "titolo": "Russia, il Cremlino minaccia una risposta se la Polonia abbatterà missili sopra l'Ucraina.",
-      "testo": "Giovedì il portavoce del Cremlino Dmitry Peskov ha commentato la proposta polacca discussa nell'Alleanza atlantica. La Polonia vuole poter abbattere già sopra l'Ucraina i missili russi diretti verso il territorio alleato. Peskov ha definito questa ipotesi un passo di forte scontro. Ha detto che la Russia risponderebbe con azioni simmetriche. Non ha precisato quali. Mercoledì il segretario di Stato americano Marco Rubio si era mostrato aperto alla proposta. Nell'Alleanza per ora non c'è consenso. Il venti novembre tre missili russi erano caduti nella Polonia orientale."
+      "titolo": "Stretto di Hormuz, precipita un caccia americano, salvo il pilota.",
+      "testo": "Venerdì un caccia F sedici degli Stati Uniti è precipitato vicino allo Stretto di Hormuz. Il pilota si è lanciato vicino alla costa dell'Oman ed è stato recuperato in mare. Il Comando centrale americano dice che è in buone condizioni. La causa non è chiara ed è in corso un'indagine. I media di Stato iraniani affermano che la difesa aerea ha aperto il fuoco sull'aereo. Il Comando americano nega che un missile iraniano sia stato lanciato contro il caccia. Il presidente Donald Trump ha detto di non sapere se l'aereo sia stato colpito o abbia avuto un guasto. I caccia americani partecipano al blocco navale contro il traffico marittimo iraniano."
     },
     {
       "etichetta": "Terza notizia.",
-      "titolo": "Arabia Saudita, morti quattro ufficiali siriani, tra loro il comandante della marina.",
-      "testo": "Giovedì quattro ufficiali siriani sono morti in una base navale in Arabia Saudita. Tra loro c'è il comandante della marina siriana, il generale Mohammed al Saud. I ministeri della Difesa dei due Paesi parlano di un errore durante un'esercitazione congiunta. È stata aperta un'inchiesta comune. Secondo tre funzionari citati dall'agenzia Associated Press, la base è stata invece colpita dagli Houthi yemeniti. Gli Houthi non hanno rivendicato l'episodio. Il loro portavoce ha però riferito di attacchi contro due campi militari nel sud dell'Arabia Saudita. I militari siriani sono nel regno dopo un accordo di cooperazione firmato a novembre."
+      "titolo": "Russia, esplosione nel centro nucleare di Sarov, cinque morti.",
+      "testo": "Nella notte tra giovedì e venerdì un'esplosione ha colpito il centro di ricerca nucleare di Sarov, in Russia. Sono morti cinque dipendenti. Sarov è il principale centro russo per lo sviluppo delle armi nucleari. La direzione parla della detonazione accidentale di una carica in un reparto per munizioni convenzionali. Le autorità russe affermano che non ci sono rischi per la popolazione. Dicono anche che la radioattività è nella norma. L'ispettorato italiano per la sicurezza nucleare non ha rilevato anomalie. Nella stessa notte droni ucraini avevano colpito la regione. Un consigliere del presidente Zelensky ha precisato che i bersagli non erano vicini a Sarov."
     },
     {
       "etichetta": "Quarta notizia.",
-      "titolo": "Gaza, la forza internazionale prevede cinquecento militari entro sessanta giorni.",
-      "testo": "Giovedì il generale americano Jasper Jeffers ha illustrato i piani della Forza internazionale di stabilizzazione per Gaza. Jeffers comanda la forza, che ha un mandato delle Nazioni Unite. Ha detto che circa cinquecento militari potranno arrivare entro sessanta giorni. Il primo dispiegamento sarà a Rafah, nel sud della Striscia. I primi compiti saranno la sicurezza delle basi e delle strade. Jeffers non ha indicato tempi per il disarmo di Hamas. Nessun soldato americano entrerà a Gaza. Israele esclude ritiri prima del disarmo di Hamas."
+      "titolo": "Parigi, quaranta Paesi discutono come fermare la flotta ombra russa.",
+      "testo": "Venerdì a Parigi si sono riuniti i rappresentanti di quaranta Paesi. L'incontro era guidato da Francia e Regno Unito. Il tema era la flotta ombra, cioè le petroliere che la Russia usa per aggirare le sanzioni. Una dichiarazione comune prevede più abbordaggi, controlli e ispezioni di queste navi. L'ha firmata una parte dei partecipanti, insieme all'Unione europea. Si è discusso anche di limitare le importazioni russe di prodotti petroliferi. Il Cremlino ha condannato questa ipotesi. Il ministero degli Esteri russo ha avvertito che potrebbe adottare contromisure."
     },
     {
       "etichetta": "Quinta notizia.",
-      "titolo": "Sudan, un drone colpisce una foresteria di operatori umanitari a Nyala.",
-      "testo": "Nella notte tra mercoledì e giovedì un drone ha colpito una foresteria umanitaria a Nyala, nel Darfur meridionale. All'interno c'era personale delle Nazioni Unite e di organizzazioni non governative. Le Nazioni Unite non segnalano vittime. Non hanno indicato i responsabili. La coordinatrice umanitaria Denise Brown ha ricordato che gli operatori non sono un obiettivo legittimo. Il segretario generale António Guterres ha chiesto di accertare le responsabilità e di fermare subito i combattimenti. In Sudan l'esercito e le Forze di supporto rapido combattono dall'aprile duemilaventitré."
+      "titolo": "Libano, militari feriti durante le proteste di Hezbollah a Beirut.",
+      "testo": "Venerdì i sostenitori di Hezbollah hanno protestato a Beirut per il quarto giorno consecutivo. L'esercito libanese riferisce che una pattuglia è stata attaccata con una granata e colpi d'arma da fuoco. Almeno tre militari sono rimasti feriti. Vicino alla sede del governo i manifestanti hanno lanciato pietre e fuochi d'artificio. Le forze di sicurezza hanno risposto con gas lacrimogeni. La protesta riguarda un camion di esplosivi di Hezbollah sequestrato a ottobre. Il governo ha affidato il caso a un tribunale speciale per la sicurezza nazionale. Il presidente Joseph Aoun ha ribadito che le armi devono essere controllate solo dallo Stato."
+    },
+    {
+      "etichetta": "Sesta notizia.",
+      "titolo": "Siria, Israele uccide sei uomini armati vicino al Golan.",
+      "testo": "Venerdì pomeriggio l'esercito israeliano ha ucciso sei uomini armati nel sud della Siria. Secondo i militari, il gruppo era entrato nella zona di sicurezza controllata da Israele. Gli uomini hanno sparato contro un drone israeliano, che è caduto. Israele ha risposto con artiglieria, carri armati ed elicotteri. Un elicottero è stato colpito da armi leggere ed è atterrato con danni lievi. Nessun soldato israeliano è rimasto ferito. L'identità del gruppo non è nota. Le autorità siriane hanno aperto un'indagine. Dicono di voler mantenere la tregua lungo il confine."
     }
   ],
   "chiusura": "Questo era il brief di oggi su conflitti e geopolitica. Buona giornata."
