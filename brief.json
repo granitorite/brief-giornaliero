@@ -1,36 +1,36 @@
 {
-  "data": "2026-12-07",
-  "apertura": "Buongiorno. Oggi è lunedì sette dicembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
+  "data": "2026-12-08",
+  "apertura": "Buongiorno. Oggi è martedì otto dicembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
   "notizie": [
     {
       "etichetta": "Prima notizia.",
-      "titolo": "Israele, Eisenkot annuncia la formazione di un nuovo governo.",
-      "testo": "Domenica sera Gadi Eisenkot ha comunicato al presidente Isaac Herzog di aver formato un governo. Eisenkot è un ex capo di stato maggiore e guida il partito Yashar. L'annuncio è arrivato poco prima della scadenza del suo mandato. Ora il governo deve ottenere la fiducia della Knesset, il parlamento israeliano. Secondo Al Jazeera, il voto deve tenersi entro domenica tredici dicembre. La coalizione conta per ora su quarantasei deputati. Per la maggioranza ne servono sessantuno su centoventi. Se il voto passa, Eisenkot prende il posto di Benjamin Netanyahu. In caso contrario Netanyahu resta in carica per gli affari correnti."
+      "titolo": "Stati Uniti, Trump minaccia il ritiro delle truppe e lo stop agli aiuti all'Ucraina.",
+      "testo": "Lunedì il presidente Donald Trump ha legato la presenza militare americana all'estero al negoziato sul bilancio federale. Lo ha scritto sulla sua piattaforma Truth Social. Secondo Trump, un blocco delle attività del governo costringerebbe a spostare le truppe da Europa e Asia. Si fermerebbero anche gli aiuti esteri, compresi quelli all'Ucraina. Il Congresso deve approvare i fondi entro venerdì undici dicembre. I Democratici chiedono di limitare i finanziamenti alla guerra contro l'Iran. Non è chiaro se il presidente possa sospendere gli aiuti senza il Congresso."
     },
     {
       "etichetta": "Seconda notizia.",
-      "titolo": "Arabia Saudita, un drone degli Houthi colpisce un grattacielo a Riad.",
-      "testo": "Domenica sera un drone ha colpito la torre Al Faisaliah, un grattacielo di uffici nel centro di Riad. Lo ha confermato la protezione civile saudita. I danni sono limitati e non ci sono feriti. I ribelli Houthi dello Yemen hanno rivendicato l'attacco. Il giorno prima avevano minacciato l'edificio e invitato chi ci lavora ad andarsene. Poco dopo la mezzanotte la coalizione guidata da Riad ha segnalato un altro attacco. L'obiettivo era una centrale elettrica sull'isola di Farasan, nel Mar Rosso. Anche lì non ci sono vittime. Sabato la coalizione aveva annunciato di aver distrutto una postazione di lancio di missili a Sanaa, la capitale yemenita."
+      "titolo": "Yemen, gli Houthi denunciano nove morti nei raid aerei sauditi.",
+      "testo": "Lunedì i ribelli Houthi hanno riferito di nove morti in attacchi aerei sauditi sullo Yemen. Il bilancio viene dai media del gruppo e non è verificato in modo indipendente. Un'altra emittente degli stessi ribelli parla di almeno sei morti. All'alba è stato colpito un mercato nel quartiere di Hadda, a Sanaa. Lì sono morti due lavoratori di un ristorante. Altri raid hanno colpito le province di Taiz e Ibb. Lunedì sera le autorità saudite hanno annunciato di aver intercettato un missile degli Houthi sopra Riad. Domenica un drone aveva colpito un grattacielo della capitale saudita."
     },
     {
       "etichetta": "Terza notizia.",
-      "titolo": "Stretto di Hormuz, il caccia americano precipitato è stato colpito da fuoco amico.",
-      "testo": "Domenica il Comando centrale degli Stati Uniti ha diffuso una prima valutazione sul caccia F sedici precipitato venerdì. L'aereo era caduto vicino allo Stretto di Hormuz. Secondo il comando, è stato colpito per errore da un altro aereo americano. Il pilota si è lanciato ed è in buone condizioni. L'indagine completa è ancora in corso. I militari americani parlano di una situazione operativa molto dinamica, con diverse minacce iraniane. L'Iran aveva prima sostenuto di aver abbattuto l'aereo, poi aveva ritirato questa versione. Nella zona i combattimenti sono ripresi dopo un periodo di calma."
+      "titolo": "Ucraina, Londra promette a Kiev nuovi missili a lungo raggio.",
+      "testo": "Lunedì il primo ministro britannico Andy Burnham ha annunciato un nuovo pacchetto di missili da crociera a lungo raggio per l'Ucraina. Le consegne cominceranno il mese prossimo. L'annuncio è arrivato durante la visita a Londra del presidente Volodymyr Zelensky. Zelensky ha avvertito che la Russia prepara attacchi ibridi contro i sistemi finanziari europei. Il capo dell'ufficio presidenziale ucraino ha detto che entro la settimana è possibile uno scambio di oltre mille prigionieri di guerra. Intanto a Izium, nella regione di Kharkiv, una bomba planante russa ha ucciso due persone. I feriti sono diciassette."
     },
     {
       "etichetta": "Quarta notizia.",
-      "titolo": "Pakistan, il governo accusa l'India per l'attacco alla miniera di Reko Diq.",
-      "testo": "Domenica il ministro dell'Interno pachistano Mohsin Naqvi ha accusato i servizi segreti indiani di aver organizzato l'attacco alla miniera di Reko Diq. La miniera di rame e oro si trova nella provincia del Belucistan. Era stata assaltata nella notte tra venerdì e sabato. L'attacco è stato rivendicato dal Fronte di liberazione del Belucistan, un gruppo separatista. Secondo Naqvi, gli assalitori hanno usato un veicolo con circa duemila chili di esplosivo. Hanno poi preso in ostaggio ventitré persone. Sono morte almeno otto persone, tra cui tre lavoratori stranieri. L'India ha respinto le accuse. La società canadese Barrick ha sospeso tutte le attività nel sito."
+      "titolo": "Somalia, decine di morti negli scontri per il controllo di Baidoa.",
+      "testo": "A Baidoa, nel sud ovest della Somalia, si combatte da domenica. Le forze fedeli all'ex presidente regionale Abdiaziz Laftagareen cercano di togliere la città alle truppe governative. Lunedì gli scontri sono proseguiti per il secondo giorno. I bilanci sono molto diversi e vanno da venti a quasi ottanta morti. Nessuna cifra ufficiale è stata diffusa. Laftagareen sostiene di aver preso la città, ma questa versione non è verificata. Il ministero della Difesa parla di un'operazione ancora in corso. Baidoa ospita oltre mezzo milione di sfollati."
     },
     {
       "etichetta": "Quinta notizia.",
-      "titolo": "Ucraina, Zelensky avverte di nuovi attacchi russi alla rete elettrica.",
-      "testo": "Domenica il presidente Volodymyr Zelensky ha detto che la Russia prepara nuovi attacchi contro energia e trasporti. Secondo lui, l'obiettivo è lasciare l'Ucraina senza elettricità. Zelensky ha riferito che in una settimana Mosca ha lanciato circa millesettecentocinquanta droni e ottantadue missili. Nella notte tra sabato e domenica sono state colpite centrali e sottostazioni in quattro regioni. Nella notte tra domenica e lunedì droni russi hanno colpito Kryvyi Rih, nel centro del Paese. Un uomo è morto e sei persone sono rimaste ferite. Sono stati colpiti un palazzo residenziale e un mercato."
+      "titolo": "Afghanistan, un raid aereo attribuito al Pakistan uccide tre militari a Nimroz.",
+      "testo": "Nelle prime ore di martedì un attacco aereo ha colpito un edificio nella provincia di Nimroz, nel sud ovest dell'Afghanistan. Le autorità afghane lo attribuiscono al Pakistan. Il bilancio provvisorio è di tre militari morti e quattro feriti. Secondo un funzionario afghano, l'obiettivo era una sede dei servizi di intelligence. Il governo pachistano non ha commentato. L'attacco arriva pochi giorni dopo l'assalto alla miniera di Reko Diq, nel Belucistan pachistano. Islamabad accusa Kabul di ospitare gruppi armati. I talebani respingono l'accusa."
     },
     {
       "etichetta": "Sesta notizia.",
-      "titolo": "Nigeria, sale a novantotto morti il bilancio degli attacchi nello Stato di Plateau.",
-      "testo": "Domenica sera un'associazione locale ha aggiornato il bilancio degli attacchi nello Stato di Plateau, nel centro della Nigeria. I morti sarebbero almeno novantotto e i dispersi undici. Le autorità locali avevano parlato in precedenza di almeno ottanta morti. Gli attacchi hanno colpito tra giovedì e venerdì diversi villaggi dell'area di Barkin Ladi. Le vittime sono state sepolte in fosse comuni. Secondo l'associazione, oltre mille case sono state distrutte. Non è chiaro chi siano i responsabili. Il governatore ha vietato la circolazione delle moto dopo le diciassette."
+      "titolo": "Libano, settimo giorno di proteste dei sostenitori di Hezbollah.",
+      "testo": "Lunedì i sostenitori di Hezbollah hanno bloccato le strade di Beirut per il settimo giorno consecutivo. Hanno bruciato pneumatici nel centro e sulla strada per l'aeroporto internazionale. Le proteste contestano le misure del governo contro le attività militari del gruppo. Secondo il governo, i feriti tra militari e agenti sono circa centoquindici. Il primo ministro Nawaf Salam ha detto che l'esecutivo non farà marcia indietro. Hezbollah annuncia che le proteste continueranno senza una scadenza."
     }
   ],
   "chiusura": "Questo era il brief di oggi su conflitti e geopolitica. Buona giornata."
