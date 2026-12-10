@@ -1,36 +1,36 @@
 {
-  "data": "2026-12-09",
-  "apertura": "Buongiorno. Oggi è mercoledì nove dicembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
+  "data": "2026-12-10",
+  "apertura": "Buongiorno. Oggi è giovedì dieci dicembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
   "notizie": [
     {
       "etichetta": "Prima notizia.",
-      "titolo": "Afghanistan, Kabul rivendica raid di rappresaglia sul Pakistan.",
-      "testo": "Martedì sera l'Afghanistan ha colpito obiettivi nel Belucistan, nel sud ovest del Pakistan. Lo ha annunciato il ministero della Difesa di Kabul. Nel mirino c'era una sede legata ai servizi di intelligence pachistani nel distretto di Nushki. Kabul parla di ventiquattro tra agenti e militari pachistani uccisi o feriti. Il dato non è verificato in modo indipendente. Il raid risponde all'attacco aereo pachistano sulla provincia afghana di Nimroz. Secondo Islamabad, quell'attacco aveva ucciso oltre trentasei miliziani. Kabul aveva contato invece tre militari morti."
+      "titolo": "Ucraina, Mosca annuncia l'assalto a Zaporizhzhia e Kiev smentisce.",
+      "testo": "Mercoledì il capo di stato maggiore russo Valery Gerasimov ha annunciato un'operazione per prendere la città di Zaporizhzhia. Ha detto al presidente Vladimir Putin che le truppe puntano ai sobborghi entro dicembre. Ha rivendicato anche la conquista di Orikhiv. Lo stato maggiore ucraino ha smentito e afferma di respingere gli attacchi verso la cittadina. Putin ha indicato come priorità la presa di tutto il Donetsk. Sempre mercoledì un attacco ucraino ha colpito Taganrog, nel sud della Russia. Secondo il governatore regionale, i morti sono almeno otto. I feriti sono settantasette."
     },
     {
       "etichetta": "Seconda notizia.",
-      "titolo": "Arabia Saudita, un attacco degli Houthi colpisce una torre a Riad.",
-      "testo": "Nelle prime ore di mercoledì un attacco dei ribelli Houthi dallo Yemen ha colpito Riad. È stata danneggiata la Kingdom Tower, uno dei grattacieli simbolo della capitale saudita. La protezione civile saudita conta tredici feriti. La coalizione a guida saudita afferma di aver intercettato due missili balistici diretti sulla città. Il principe Alwaleed bin Talal, legato alla proprietà dell'edificio, ha ordinato l'avvio delle riparazioni. Domenica un drone aveva già colpito un altro grattacielo di Riad."
+      "titolo": "Yemen, nuovi raid su Sanaa dopo l'attacco degli Houthi a Riad.",
+      "testo": "Mercoledì gli Houthi hanno denunciato nuovi raid aerei sulla capitale Sanaa e sulle province di Taiz e Saada. Li attribuiscono all'aviazione saudita. La coalizione a guida saudita non ha commentato. Martedì un raid aveva colpito una centrale elettrica di Sanaa. Il ministero della Salute degli Houthi conta otto morti e cinquantuno feriti. Il dato non è verificato in modo indipendente. Anche le forze del governo yemenita rivendicano attacchi contro i ribelli. Lo scontro segue l'attacco degli Houthi alla Kingdom Tower di Riad."
     },
     {
       "etichetta": "Terza notizia.",
-      "titolo": "Stati Uniti, nuove sanzioni contro una rete che trasporta petrolio iraniano.",
-      "testo": "Martedì il Tesoro degli Stati Uniti ha annunciato nuove sanzioni legate all'Iran. Colpiscono una rete di società di navigazione accusata di esportare petrolio iraniano nascondendone l'origine. Le misure riguardano undici persone, ventuno società e due petroliere. Al centro della rete c'è Viktor Baranskyi, ex parlamentare ucraino oggi cittadino russo. Il segretario al Tesoro Scott Bessent ha annunciato una nuova fase della pressione finanziaria su Teheran. Ha detto che gran parte delle prossime mosse non sarà resa pubblica. La guerra di Stati Uniti e Israele contro l'Iran è cominciata a febbraio."
+      "titolo": "Israele, oggi il voto di fiducia sul governo Eisenkot.",
+      "testo": "Oggi, giovedì, il parlamento israeliano vota la fiducia al governo di emergenza di Gadi Eisenkot. La seduta comincia alle diciassette e trenta, ora locale. Se il voto passa, il governo giura subito e Benjamin Netanyahu lascia la guida del paese. Eisenkot non ha la maggioranza assoluta di sessantuno seggi su centoventi. Conta su un margine ristretto e sull'appoggio o sull'astensione dei partiti arabi. Nella coalizione è entrato anche il partito ultraortodosso Giudaismo unito della Torah. Netanyahu ha chiamato i suoi sostenitori a protestare."
     },
     {
       "etichetta": "Quarta notizia.",
-      "titolo": "Ucraina, attacco russo notturno su Zaporizhzhia e sulla regione di Kiev.",
-      "testo": "Nella notte tra martedì e mercoledì la Russia ha lanciato un nuovo attacco sull'Ucraina. Il ministero della Difesa russo parla di un attacco massiccio su Zaporizhzhia e sulla regione di Kiev. Mosca sostiene di aver colpito impianti dell'industria militare e infrastrutture di trasporto. Le autorità locali di Zaporizhzhia riferiscono di sette feriti e di palazzi residenziali danneggiati. Martedì sera droni russi avevano colpito anche Kropyvnytskyi, nel centro del paese. Lì i feriti sono due. Da parte ucraina non c'è ancora un bilancio complessivo."
+      "titolo": "Congo, chiesta una tregua di sei mesi per fermare l'Ebola.",
+      "testo": "Mercoledì il direttore dell'Organizzazione mondiale della sanità, Tedros Adhanom Ghebreyesus, ha parlato al Consiglio di sicurezza delle Nazioni Unite. Ha chiesto una tregua umanitaria di almeno sei mesi nella Repubblica Democratica del Congo. Serve a far arrivare i soccorsi contro l'epidemia di Ebola. Da maggio i casi confermati sono oltre dodicimilasettecento. I morti sono più di seimilatrecento. Il contagio è stato fermato nelle quattro province senza combattimenti. Continua nelle quattro dove si combatte."
     },
     {
       "etichetta": "Quinta notizia.",
-      "titolo": "Libano, indetto uno sciopero generale sul caso degli esplosivi di Hezbollah.",
-      "testo": "Per oggi, mercoledì, in Libano è stato indetto uno sciopero generale con manifestazioni in tutto il paese. L'appello viene dall'area di Hezbollah. Un responsabile del gruppo ha precisato che l'avviso è stato diffuso dai sostenitori, ma resta valido. Martedì il presidente Joseph Aoun ha firmato il decreto che affida il caso degli esplosivi al Consiglio giudiziario. Ha detto che la decisione non sarà ritirata. Il caso riguarda esplosivo di Hezbollah sequestrato a ottobre. Un giudice ha aperto un procedimento contro trentadue manifestanti arrestati."
+      "titolo": "Sudan, gli Stati Uniti chiedono una tregua umanitaria di novanta giorni.",
+      "testo": "Mercoledì il segretario di Stato americano Marco Rubio ha chiesto una tregua umanitaria di almeno novanta giorni in Sudan. Ha parlato nella conferenza stampa di fine anno a Washington. Ha definito il conflitto una guerra per procura tra i paesi che sostengono l'esercito e le Forze di supporto rapido. Secondo Rubio, le parti abbandonano i negoziati ogni volta che pensano di avanzare sul terreno. Nei giorni scorsi gli Emirati Arabi Uniti erano usciti dal gruppo di mediazione sul Sudan. La guerra dura da aprile duemilaventitré."
     },
     {
       "etichetta": "Sesta notizia.",
-      "titolo": "Cina e Russia, intesa sulla sicurezza e critiche al riarmo del Giappone.",
-      "testo": "Martedì a Pechino Cina e Russia hanno concordato una cooperazione più stretta su sicurezza e politica estera. Si sono incontrati il ministro degli Esteri cinese Wang Yi e Sergei Shoigu, segretario del Consiglio di sicurezza russo. Secondo il ministero degli Esteri cinese, i due paesi si oppongono al riarmo del Giappone. Il resoconto russo non cita Tokyo. Sempre martedì Mosca ha reso nota una protesta formale per i nuovi missili giapponesi previsti sull'isola di Hokkaido. La base dista circa duecento chilometri dalle isole Curili meridionali, contese tra i due paesi. Tokyo ha confermato lo schieramento."
+      "titolo": "Colombia, un drone esplosivo contro l'elicottero del presidente.",
+      "testo": "Mercoledì a Pasto, nel sud della Colombia, un drone con esplosivo ha mancato l'elicottero del presidente Abelardo de la Espriella. Il drone è caduto su un'abitazione a poca distanza dall'eliporto. È morta almeno una persona, una donna. Un'altra è in condizioni critiche. Il presidente ha parlato di attentato terroristico. Il ministero della Difesa indaga su un gruppo dissidente delle ex Forze armate rivoluzionarie della Colombia. Da oggi trecento poliziotti militari pattugliano la città."
     }
   ],
   "chiusura": "Questo era il brief di oggi su conflitti e geopolitica. Buona giornata."
