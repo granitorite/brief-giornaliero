@@ -1,36 +1,36 @@
 {
-  "data": "2026-12-10",
-  "apertura": "Buongiorno. Oggi è giovedì dieci dicembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
+  "data": "2026-12-11",
+  "apertura": "Buongiorno. Oggi è venerdì undici dicembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
   "notizie": [
     {
       "etichetta": "Prima notizia.",
-      "titolo": "Ucraina, Mosca annuncia l'assalto a Zaporizhzhia e Kiev smentisce.",
-      "testo": "Mercoledì il capo di stato maggiore russo Valery Gerasimov ha annunciato un'operazione per prendere la città di Zaporizhzhia. Ha detto al presidente Vladimir Putin che le truppe puntano ai sobborghi entro dicembre. Ha rivendicato anche la conquista di Orikhiv. Lo stato maggiore ucraino ha smentito e afferma di respingere gli attacchi verso la cittadina. Putin ha indicato come priorità la presa di tutto il Donetsk. Sempre mercoledì un attacco ucraino ha colpito Taganrog, nel sud della Russia. Secondo il governatore regionale, i morti sono almeno otto. I feriti sono settantasette."
+      "titolo": "Israele, Eisenkot giura da primo ministro e Netanyahu passa all'opposizione.",
+      "testo": "Giovedì il parlamento israeliano ha votato la fiducia al governo di Gadi Eisenkot. I voti a favore sono stati cinquantotto. I contrari sono stati cinquanta. Gli undici deputati della Lista comune, a maggioranza araba, si sono astenuti. Eisenkot ha giurato subito dopo il voto. Guida un governo di minoranza, senza la maggioranza assoluta dei centoventi seggi. Avigdor Lieberman va alla Difesa e Yair Lapid agli Esteri. Eisenkot ha promesso una commissione d'inchiesta sugli attacchi del sette ottobre duemilaventitré. Benjamin Netanyahu passa all'opposizione e ha detto che lavorerà per tornare al governo."
     },
     {
       "etichetta": "Seconda notizia.",
-      "titolo": "Yemen, nuovi raid su Sanaa dopo l'attacco degli Houthi a Riad.",
-      "testo": "Mercoledì gli Houthi hanno denunciato nuovi raid aerei sulla capitale Sanaa e sulle province di Taiz e Saada. Li attribuiscono all'aviazione saudita. La coalizione a guida saudita non ha commentato. Martedì un raid aveva colpito una centrale elettrica di Sanaa. Il ministero della Salute degli Houthi conta otto morti e cinquantuno feriti. Il dato non è verificato in modo indipendente. Anche le forze del governo yemenita rivendicano attacchi contro i ribelli. Lo scontro segue l'attacco degli Houthi alla Kingdom Tower di Riad."
+      "titolo": "Russia, Putin lega la fine della guerra alla conquista del Donbass.",
+      "testo": "Giovedì a Mosca il presidente russo Vladimir Putin ha tenuto la conferenza stampa di fine anno. È durata circa quattro ore. Putin ha detto che la guerra finirà solo quando la Russia controllerà tutto il Donbass, nell'est dell'Ucraina. Non ha indicato una data per la fine dei combattimenti. Ha sostenuto che l'Ucraina controlla ancora circa l'otto per cento della regione di Donetsk. Ha annunciato un rafforzamento militare a Kaliningrad, il territorio russo tra Polonia e Lituania. Kiev e diversi osservatori contestano che Mosca abbia il vantaggio sul terreno. I negoziati mediati dagli Stati Uniti restano fermi."
     },
     {
       "etichetta": "Terza notizia.",
-      "titolo": "Israele, oggi il voto di fiducia sul governo Eisenkot.",
-      "testo": "Oggi, giovedì, il parlamento israeliano vota la fiducia al governo di emergenza di Gadi Eisenkot. La seduta comincia alle diciassette e trenta, ora locale. Se il voto passa, il governo giura subito e Benjamin Netanyahu lascia la guida del paese. Eisenkot non ha la maggioranza assoluta di sessantuno seggi su centoventi. Conta su un margine ristretto e sull'appoggio o sull'astensione dei partiti arabi. Nella coalizione è entrato anche il partito ultraortodosso Giudaismo unito della Torah. Netanyahu ha chiamato i suoi sostenitori a protestare."
+      "titolo": "Stati Uniti, la Camera vota per fermare la guerra contro l'Iran.",
+      "testo": "Giovedì la Camera dei rappresentanti degli Stati Uniti ha approvato una risoluzione sui poteri di guerra. I voti a favore sono stati duecentotredici. I contrari sono stati duecentootto. Quattro repubblicani hanno votato con i democratici. Il testo chiede al presidente Donald Trump di ritirare le forze dalle ostilità contro l'Iran, salvo autorizzazione del Congresso. Non fissa scadenze e non taglia i fondi. La Casa Bianca si è opposta. Non è chiaro se il Senato esaminerà il testo entro l'anno. A novembre il Senato aveva respinto una risoluzione simile. Dal tre gennaio i democratici avranno la maggioranza in entrambe le camere."
     },
     {
       "etichetta": "Quarta notizia.",
-      "titolo": "Congo, chiesta una tregua di sei mesi per fermare l'Ebola.",
-      "testo": "Mercoledì il direttore dell'Organizzazione mondiale della sanità, Tedros Adhanom Ghebreyesus, ha parlato al Consiglio di sicurezza delle Nazioni Unite. Ha chiesto una tregua umanitaria di almeno sei mesi nella Repubblica Democratica del Congo. Serve a far arrivare i soccorsi contro l'epidemia di Ebola. Da maggio i casi confermati sono oltre dodicimilasettecento. I morti sono più di seimilatrecento. Il contagio è stato fermato nelle quattro province senza combattimenti. Continua nelle quattro dove si combatte."
+      "titolo": "Unione europea, rinviate a gennaio le decisioni su bilancio e fondi all'Ucraina.",
+      "testo": "Giovedì il presidente del Consiglio europeo António Costa ha rinviato i negoziati sul bilancio dell'Unione europea dal duemilaventotto al duemilatrentaquattro. Slitta anche la decisione su un prestito da quarantacinque miliardi di euro all'Ucraina per il duemilaventisette. Il rinvio è stato chiesto dal capo del governo spagnolo Pedro Sánchez. Dopo le elezioni guida un governo provvisorio e ha scritto di non poter impegnare la Spagna. I colloqui riprenderanno nella seconda metà di gennaio. Il cancelliere tedesco Friedrich Merz si è detto rammaricato, ma considera il rinvio una scelta responsabile."
     },
     {
       "etichetta": "Quinta notizia.",
-      "titolo": "Sudan, gli Stati Uniti chiedono una tregua umanitaria di novanta giorni.",
-      "testo": "Mercoledì il segretario di Stato americano Marco Rubio ha chiesto una tregua umanitaria di almeno novanta giorni in Sudan. Ha parlato nella conferenza stampa di fine anno a Washington. Ha definito il conflitto una guerra per procura tra i paesi che sostengono l'esercito e le Forze di supporto rapido. Secondo Rubio, le parti abbandonano i negoziati ogni volta che pensano di avanzare sul terreno. Nei giorni scorsi gli Emirati Arabi Uniti erano usciti dal gruppo di mediazione sul Sudan. La guerra dura da aprile duemilaventitré."
+      "titolo": "Sud Sudan, otto aree a rischio carestia nel duemilaventisette.",
+      "testo": "Giovedì tre agenzie delle Nazioni Unite hanno pubblicato la nuova analisi sulla fame in Sud Sudan. Tra aprile e luglio duemilaventisette circa otto milioni e settecentomila persone avranno gravi difficoltà a procurarsi cibo. È il numero più alto mai registrato nel paese. Centoundicimila persone rischiano il livello più grave, quello di catastrofe. Otto aree in cinque contee sono a rischio carestia. Le cause indicate sono il conflitto, la siccità, la crisi economica e il calo degli aiuti. Un comitato indipendente sta esaminando la contea di Nyirol. Le conclusioni sono attese entro il ventidue dicembre."
     },
     {
       "etichetta": "Sesta notizia.",
-      "titolo": "Colombia, un drone esplosivo contro l'elicottero del presidente.",
-      "testo": "Mercoledì a Pasto, nel sud della Colombia, un drone con esplosivo ha mancato l'elicottero del presidente Abelardo de la Espriella. Il drone è caduto su un'abitazione a poca distanza dall'eliporto. È morta almeno una persona, una donna. Un'altra è in condizioni critiche. Il presidente ha parlato di attentato terroristico. Il ministero della Difesa indaga su un gruppo dissidente delle ex Forze armate rivoluzionarie della Colombia. Da oggi trecento poliziotti militari pattugliano la città."
+      "titolo": "Stati Uniti e Corea del Sud, ripartono i colloqui sui sottomarini nucleari.",
+      "testo": "Giovedì a Washington il consigliere sudcoreano per la sicurezza nazionale Wi Sung-lac ha incontrato il segretario di Stato americano Marco Rubio. Ha annunciato che i due paesi riprenderanno presto i colloqui sui sottomarini a propulsione nucleare. Si parlerà anche di arricchimento dell'uranio e di riciclo del combustibile usato. Il primo incontro si era tenuto a Seul a giugno, poi il negoziato si era fermato. Il prossimo sarà a Washington, ma non c'è ancora una data. La Cina ha espresso preoccupazione per i rischi di proliferazione."
     }
   ],
   "chiusura": "Questo era il brief di oggi su conflitti e geopolitica. Buona giornata."
