@@ -1,36 +1,36 @@
 {
-  "data": "2026-12-11",
-  "apertura": "Buongiorno. Oggi è venerdì undici dicembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
+  "data": "2026-12-12",
+  "apertura": "Buongiorno. Oggi è sabato dodici dicembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
   "notizie": [
     {
       "etichetta": "Prima notizia.",
-      "titolo": "Israele, Eisenkot giura da primo ministro e Netanyahu passa all'opposizione.",
-      "testo": "Giovedì il parlamento israeliano ha votato la fiducia al governo di Gadi Eisenkot. I voti a favore sono stati cinquantotto. I contrari sono stati cinquanta. Gli undici deputati della Lista comune, a maggioranza araba, si sono astenuti. Eisenkot ha giurato subito dopo il voto. Guida un governo di minoranza, senza la maggioranza assoluta dei centoventi seggi. Avigdor Lieberman va alla Difesa e Yair Lapid agli Esteri. Eisenkot ha promesso una commissione d'inchiesta sugli attacchi del sette ottobre duemilaventitré. Benjamin Netanyahu passa all'opposizione e ha detto che lavorerà per tornare al governo."
+      "titolo": "Ucraina, annunciate due tregue per le feste e uno scambio di prigionieri.",
+      "testo": "Venerdì il presidente degli Stati Uniti Donald Trump ha parlato al telefono con il presidente russo Vladimir Putin. Trump ha annunciato due brevi tregue in Ucraina. La prima va dal trentuno dicembre al due gennaio. La seconda va dal sei all'otto gennaio. Il Cremlino ha confermato e sostiene che la proposta sia partita da Putin. Trump ha chiesto una pausa anche dal ventiquattro al ventisei dicembre, ma su queste date non c'è accordo. Il presidente ucraino Volodymyr Zelensky appoggia la tregua e dice che i dettagli sono ancora da definire. È stato confermato anche uno scambio di tremilaquattrocentoquattro prigionieri, metà per parte. Secondo il Cremlino potrebbe avvenire il quindici e il sedici dicembre."
     },
     {
       "etichetta": "Seconda notizia.",
-      "titolo": "Russia, Putin lega la fine della guerra alla conquista del Donbass.",
-      "testo": "Giovedì a Mosca il presidente russo Vladimir Putin ha tenuto la conferenza stampa di fine anno. È durata circa quattro ore. Putin ha detto che la guerra finirà solo quando la Russia controllerà tutto il Donbass, nell'est dell'Ucraina. Non ha indicato una data per la fine dei combattimenti. Ha sostenuto che l'Ucraina controlla ancora circa l'otto per cento della regione di Donetsk. Ha annunciato un rafforzamento militare a Kaliningrad, il territorio russo tra Polonia e Lituania. Kiev e diversi osservatori contestano che Mosca abbia il vantaggio sul terreno. I negoziati mediati dagli Stati Uniti restano fermi."
+      "titolo": "Ucraina, attacchi russi su mezzi pubblici a Zaporizhzhia, venticinque morti.",
+      "testo": "Venerdì un attacco russo ha colpito un autobus a Zaporizhzhia, nel sud est dell'Ucraina. Secondo il governatore regionale sono morte venti persone. I feriti sono undici, tra cui un bambino. Un secondo attacco nella stessa città ha colpito un altro mezzo di trasporto pubblico. Lì i morti sono cinque. Zelensky ha detto che la Russia non poteva aver sbagliato bersaglio. Ha aggiunto che altri colpi sono arrivati mentre i soccorritori erano al lavoro. Nello stesso giorno altri attacchi russi hanno ucciso due persone nella regione di Kiev."
     },
     {
       "etichetta": "Terza notizia.",
-      "titolo": "Stati Uniti, la Camera vota per fermare la guerra contro l'Iran.",
-      "testo": "Giovedì la Camera dei rappresentanti degli Stati Uniti ha approvato una risoluzione sui poteri di guerra. I voti a favore sono stati duecentotredici. I contrari sono stati duecentootto. Quattro repubblicani hanno votato con i democratici. Il testo chiede al presidente Donald Trump di ritirare le forze dalle ostilità contro l'Iran, salvo autorizzazione del Congresso. Non fissa scadenze e non taglia i fondi. La Casa Bianca si è opposta. Non è chiaro se il Senato esaminerà il testo entro l'anno. A novembre il Senato aveva respinto una risoluzione simile. Dal tre gennaio i democratici avranno la maggioranza in entrambe le camere."
+      "titolo": "Kiev, un'autobomba uccide un generale ucraino e altre tre persone.",
+      "testo": "Venerdì un'auto è esplosa nel centro di Kiev. Sono morte quattro persone. Tra loro c'è il generale di brigata Serhii Sirchenko, vicecomandante del Comando operativo Nord. La procura generale ucraina indaga per terrorismo. I servizi di sicurezza ucraini attribuiscono l'attentato alla Russia, senza aver reso pubbliche prove dirette. Le autorità russe non hanno commentato. È ritenuto l'attentato di questo tipo di più alto profilo nella capitale ucraina."
     },
     {
       "etichetta": "Quarta notizia.",
-      "titolo": "Unione europea, rinviate a gennaio le decisioni su bilancio e fondi all'Ucraina.",
-      "testo": "Giovedì il presidente del Consiglio europeo António Costa ha rinviato i negoziati sul bilancio dell'Unione europea dal duemilaventotto al duemilatrentaquattro. Slitta anche la decisione su un prestito da quarantacinque miliardi di euro all'Ucraina per il duemilaventisette. Il rinvio è stato chiesto dal capo del governo spagnolo Pedro Sánchez. Dopo le elezioni guida un governo provvisorio e ha scritto di non poter impegnare la Spagna. I colloqui riprenderanno nella seconda metà di gennaio. Il cancelliere tedesco Friedrich Merz si è detto rammaricato, ma considera il rinvio una scelta responsabile."
+      "titolo": "Congo, i casi di Ebola superano i tredicimila mentre i combattimenti frenano i soccorsi.",
+      "testo": "Venerdì le autorità sanitarie della Repubblica Democratica del Congo hanno aggiornato i dati sull'epidemia di Ebola. I casi confermati da maggio sono tredicimilatrentasette. I morti sono seimilaquattrocentonovantacinque. Quasi tutti i nuovi contagi sono nelle province orientali di Ituri e Nord Kivu, dove si combatte. Secondo le Nazioni Unite almeno dieci centri sanitari hanno chiuso o si sono trasferiti per gli scontri. Nei giorni scorsi l'Organizzazione mondiale della sanità ha chiesto al Consiglio di sicurezza una tregua umanitaria di almeno sei mesi. Il mandato della missione delle Nazioni Unite nel paese scade il venti dicembre."
     },
     {
       "etichetta": "Quinta notizia.",
-      "titolo": "Sud Sudan, otto aree a rischio carestia nel duemilaventisette.",
-      "testo": "Giovedì tre agenzie delle Nazioni Unite hanno pubblicato la nuova analisi sulla fame in Sud Sudan. Tra aprile e luglio duemilaventisette circa otto milioni e settecentomila persone avranno gravi difficoltà a procurarsi cibo. È il numero più alto mai registrato nel paese. Centoundicimila persone rischiano il livello più grave, quello di catastrofe. Otto aree in cinque contee sono a rischio carestia. Le cause indicate sono il conflitto, la siccità, la crisi economica e il calo degli aiuti. Un comitato indipendente sta esaminando la contea di Nyirol. Le conclusioni sono attese entro il ventidue dicembre."
+      "titolo": "Unione europea, intesa sul ventiduesimo pacchetto di sanzioni alla Russia.",
+      "testo": "Venerdì gli ambasciatori dei ventisette paesi dell'Unione europea hanno raggiunto un accordo sul ventiduesimo pacchetto di sanzioni contro la Russia. Il pacchetto colpisce altre banche russe, piattaforme di criptovalute e navi della cosiddetta flotta ombra. Vieta l'ingresso nell'area Schengen ai militari russi che hanno combattuto in Ucraina. Esclude squadre e atleti dalle gare in Europa sotto bandiera russa. Le sanzioni economiche vengono prorogate per tre anni, invece dei consueti sei mesi. L'intesa è arrivata dopo che la Bulgaria ha ritirato le sue obiezioni. La Danimarca chiedeva limiti vincolanti ai visti turistici, che non sono entrati nel testo. I ministri degli Esteri dovrebbero approvare il pacchetto lunedì a Bruxelles."
     },
     {
       "etichetta": "Sesta notizia.",
-      "titolo": "Stati Uniti e Corea del Sud, ripartono i colloqui sui sottomarini nucleari.",
-      "testo": "Giovedì a Washington il consigliere sudcoreano per la sicurezza nazionale Wi Sung-lac ha incontrato il segretario di Stato americano Marco Rubio. Ha annunciato che i due paesi riprenderanno presto i colloqui sui sottomarini a propulsione nucleare. Si parlerà anche di arricchimento dell'uranio e di riciclo del combustibile usato. Il primo incontro si era tenuto a Seul a giugno, poi il negoziato si era fermato. Il prossimo sarà a Washington, ma non c'è ancora una data. La Cina ha espresso preoccupazione per i rischi di proliferazione."
+      "titolo": "Libano, le proteste dei sostenitori di Hezbollah bloccano il consiglio dei ministri.",
+      "testo": "Giovedì a Beirut i sostenitori di Hezbollah hanno bloccato le strade intorno alla sede del governo. Diversi ministri non hanno potuto raggiungere il palazzo. Il primo ministro Nawaf Salam ha rinviato la seduta alla prossima settimana. Era il decimo giorno consecutivo di proteste. La contestazione è nata il primo dicembre. Quel giorno il governo ha deferito alla più alta corte penale tredici persone sospettate di contrabbando di esplosivi per Hezbollah. Salam ha detto che il governo non tornerà indietro sotto minaccia. Il presidente Joseph Aoun ha avvertito che le proteste mettono a rischio la pace civile."
     }
   ],
   "chiusura": "Questo era il brief di oggi su conflitti e geopolitica. Buona giornata."
