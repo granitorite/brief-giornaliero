@@ -1,36 +1,36 @@
 {
-  "data": "2026-12-29",
-  "apertura": "Buongiorno. Oggi è martedì ventinove dicembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
+  "data": "2026-12-30",
+  "apertura": "Buongiorno. Oggi è mercoledì trenta dicembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
   "notizie": [
     {
       "etichetta": "Prima notizia.",
-      "titolo": "Cuba, gli Stati Uniti colpiscono L'Avana.",
-      "testo": "Nella notte di lunedì gli Stati Uniti hanno condotto un attacco aereo su L'Avana. Il presidente Donald Trump ha detto di voler eliminare il programma cubano di droni e missili. Secondo fonti americane sono stati colpiti magazzini di droni in un cantiere navale militare. Il presidente cubano Miguel Díaz-Canel ha parlato di un ferito e di un piccolo incendio. Ha negato che Cuba possieda armi offensive. L'Avana ha interrotto le relazioni diplomatiche con Washington. Trump ha minacciato un attacco più duro in caso di ritorsione. Il segretario generale delle Nazioni Unite António Guterres ha definito l'attacco una violazione del diritto internazionale. Cuba ha chiesto riunioni urgenti del Consiglio di sicurezza e dell'Assemblea generale. Il governo italiano ha chiesto di evitare un'escalation."
+      "titolo": "Cuba, scontro al Consiglio di sicurezza dopo l'attacco americano.",
+      "testo": "Martedì il Consiglio di sicurezza delle Nazioni Unite si è riunito d'urgenza sull'attacco americano a L'Avana. Russia, Cina e Francia hanno criticato l'operazione. Il Regno Unito ha detto di non poterla sostenere. L'ambasciatore americano Mike Waltz ha difeso l'attacco come protezione delle rotte marittime. L'ambasciatore cubano ha negato che Cuba possieda armi offensive. Non risulta alcun voto. Lo stesso giorno il presidente Donald Trump ha parlato di contatti in corso con L'Avana. Ha detto che il segretario di Stato Marco Rubio sta consegnando a Cuba le condizioni americane. Il presidente cubano Miguel Díaz-Canel ha escluso un dialogo sotto pressione."
     },
     {
       "etichetta": "Seconda notizia.",
-      "titolo": "Iran, Teheran respinge i negoziati diretti.",
-      "testo": "Lunedì l'Iran ha confermato di aver ricevuto dagli Stati Uniti una proposta di negoziati diretti. Il portavoce del ministero degli Esteri Esmaeil Baghaei ha detto che Teheran la respinge finché non saranno accolte le sue richieste. Tra queste ci sono le sanzioni e il blocco navale americano dei porti iraniani. Lo stesso giorno Trump ha detto che gli Stati Uniti controllano totalmente lo stretto di Hormuz. Il comando militare americano ha annunciato di aver distrutto un drone marino iraniano. Il mezzo era sospettato di posare mine nello stretto."
+      "titolo": "Ucraina, missili su Kiev a poche ore dalla tregua di Capodanno.",
+      "testo": "Nella notte di mercoledì la Russia ha lanciato missili balistici su Kiev. Una persona è morta e un'altra è rimasta ferita in un sobborgo della capitale. In città i servizi di emergenza hanno contato quattro feriti. Martedì gli attacchi russi avevano ucciso almeno cinque civili nel paese. Un attacco ha lasciato senza corrente la città di Kryvyi Rih. Centinaia di minatori sono rimasti bloccati sottoterra. La tregua di quarantotto ore mediata dagli Stati Uniti deve iniziare mercoledì sera."
     },
     {
       "etichetta": "Terza notizia.",
-      "titolo": "Ucraina, quattro morti e allarme per un nuovo attacco massiccio.",
-      "testo": "Lunedì gli attacchi russi hanno ucciso almeno quattro persone in Ucraina. Tre sono morte in una casa a Zaporizhzhia e una nella regione di Zhytomyr. A Kiev e nei dintorni la corrente è disponibile solo per una parte della giornata. Il presidente Volodymyr Zelensky ha avvertito che la Russia prepara un nuovo attacco massiccio. Secondo i servizi segreti ucraini potrebbero essere usati circa settanta missili. Gli obiettivi principali sarebbero le reti dell'energia, dell'acqua e dei trasporti. L'attacco precederebbe la tregua prevista per Capodanno. In Russia nove persone sono rimaste ferite per attacchi di droni ucraini, secondo le autorità locali."
+      "titolo": "Sudan ed Etiopia, le Nazioni Unite chiedono di fermare i combattimenti.",
+      "testo": "Martedì il segretario generale delle Nazioni Unite António Guterres ha chiesto la fine immediata degli scontri al confine tra Sudan ed Etiopia. Ha avvertito di conseguenze gravi per i civili in tutto il Corno d'Africa. Oltre tremilacinquecento persone sono fuggite in due giorni dallo stato sudanese di Gedaref. Il dato è dell'Organizzazione internazionale per le migrazioni. Il coordinatore umanitario delle Nazioni Unite Tom Fletcher teme un allargamento regionale del conflitto. Il Sudan accusa l'Etiopia di permettere attacchi delle Forze di supporto rapido dal proprio territorio. L'Etiopia respinge le accuse e chiede un cessate il fuoco."
     },
     {
       "etichetta": "Quarta notizia.",
-      "titolo": "Taiwan respinge le parole di Trump sui semiconduttori.",
-      "testo": "Domenica Trump ha annunciato che non firmerà la legge sui controlli alle esportazioni di semiconduttori verso la Cina. Non porrà però il veto, quindi il testo diventerà legge comunque. Secondo il sito Axios, Trump ha avvertito i parlamentari repubblicani che la legge rende inevitabile un attacco cinese a Taiwan. In un messaggio pubblico ha anche associato Taiwan alla Cina. Lunedì il ministero degli Esteri di Taipei ha respinto queste affermazioni come false. Pechino sostiene che la legge danneggia gravemente i rapporti con Washington."
+      "titolo": "L'Iran avverte la Corea del Sud sulla missione navale vicino a Hormuz.",
+      "testo": "Martedì il parlamento sudcoreano ha approvato l'ampliamento della missione navale Cheonghae. L'unità opererà nel mare Arabico a sud dell'Oman, a circa seicentocinquanta chilometri dallo stretto di Hormuz. Avrà anche mezzi per la ricerca delle mine. Il mandato durerà fino alla fine del duemilaventisette. Lo stesso giorno il portavoce del ministero degli Esteri iraniano Esmaeil Baghaei ha definito la decisione una violazione del diritto internazionale. Ha detto che Seul sarà ritenuta responsabile delle conseguenze. Il governo sudcoreano sostiene che la missione non fa parte della guerra tra Stati Uniti e Iran."
     },
     {
       "etichetta": "Quinta notizia.",
-      "titolo": "Sudan ed Etiopia, riunione a porte chiuse alle Nazioni Unite.",
-      "testo": "Lunedì era in programma la riunione d'urgenza del Consiglio di sicurezza delle Nazioni Unite sulla crisi tra Sudan ed Etiopia. All'ultimo momento la riunione è passata da pubblica a porte chiuse. L'ambasciatore sudanese Al-Harith Idriss si è detto profondamente deluso dalla decisione. Il Sudan accusa l'Etiopia di permettere attacchi dal proprio territorio e l'ha dichiarata Stato aggressore. L'Etiopia respinge le accuse. Il cambio di formato della riunione è confermato da una sola fonte primaria."
+      "titolo": "Finlandia, Putin ammette lo sconfinamento di un missile russo.",
+      "testo": "Lunedì il presidente russo Vladimir Putin ha ammesso che un missile russo è entrato nello spazio aereo finlandese. L'episodio risale alla settimana scorsa. Putin ha parlato di un guasto tecnico e di un fatto non intenzionale. Lo ha detto dopo una telefonata con il presidente finlandese Alexander Stubb. Il missile era stato abbattuto da caccia finlandesi. Stubb ha detto che non ci sono motivi per ritenere l'episodio deliberato. La Finlandia deciderà eventuali misure insieme ai partner dell'Unione europea e dell'Alleanza atlantica."
     },
     {
       "etichetta": "Sesta notizia.",
-      "titolo": "Serbia, i risultati ufficiali confermano la vittoria di Saicic.",
-      "testo": "Lunedì i primi risultati ufficiali hanno confermato la vittoria di Radomir Saicic alle presidenziali serbe. Il candidato del movimento studentesco ha ottenuto circa l'ottantacinque per cento dei voti. L'affluenza è stata di circa un terzo degli elettori. Il partito dell'ex presidente Aleksandar Vucic aveva boicottato il voto. Il presidente del Consiglio europeo António Costa si è congratulato con Saicic."
+      "titolo": "Yemen, i ribelli huthi denunciano decine di morti a Mokha.",
+      "testo": "Martedì le autorità sanitarie dei ribelli huthi hanno aggiornato il bilancio di un attacco aereo sulla città portuale di Mokha. I morti sarebbero almeno trentacinque e i feriti dodici. Tra morti e feriti ci sarebbero tre bambini. Gli huthi attribuiscono l'attacco di lunedì all'Arabia Saudita. Le cifre non sono state verificate in modo indipendente. Mokha si trova sul mar Rosso, vicino allo stretto di Bab el-Mandeb. Questa notizia è confermata da una sola fonte primaria."
     }
   ],
   "chiusura": "Questo era il brief di oggi su conflitti e geopolitica. Buona giornata."
