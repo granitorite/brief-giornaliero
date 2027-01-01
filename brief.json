@@ -1,37 +1,37 @@
 {
-  "data": "2026-12-31",
-  "apertura": "Buongiorno. Oggi è giovedì trentuno dicembre duemilaventisei. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
+  "data": "2027-01-01",
+  "apertura": "Buongiorno e buon anno. Oggi è venerdì primo gennaio duemilaventisette. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
   "notizie": [
     {
       "etichetta": "Prima notizia.",
-      "titolo": "Ucraina, inizia la tregua di Capodanno dopo una notte di attacchi.",
-      "testo": "Mercoledì sera è entrata in vigore la tregua di quarantotto ore tra Russia e Ucraina. È la seconda delle tre tregue festive mediate dagli Stati Uniti. Scadrà venerdì sera. Poche ore prima le due parti avevano liberato trecentocinquanta prigionieri di guerra ciascuna in Bielorussia. Un secondo scambio di pari entità è previsto per giovedì. Nella notte precedente la Russia aveva lanciato circa cinquantacinque missili e trecentocinquanta droni contro le infrastrutture energetiche ucraine. Oltre quattrocentoventimila famiglie sono rimaste senza elettricità. Nella regione russa di Kursk un attacco ucraino sulla città di Lgov ha ucciso almeno diciotto persone. Il bilancio è del governatore locale."
+      "titolo": "Iran, Teheran si dice pronta alla guerra mentre Trump valuta nuovi attacchi.",
+      "testo": "Giovedì il ministro degli Esteri iraniano Abbas Araghchi ha detto che l'Iran è pronto alla guerra più che in passato. Ha parlato a Minab, sul luogo di una scuola femminile bombardata all'inizio del conflitto. Ha avvertito che nuovi attacchi metterebbero a rischio l'intera regione. Mercoledì il presidente americano Donald Trump aveva discusso le opzioni militari con i suoi consiglieri in Florida. Giovedì Trump ha detto che non c'è nulla di imminente. Non ha però escluso nuovi attacchi. Il Qatar e l'Oman stanno conducendo nuovi colloqui di mediazione. Giovedì il prezzo del petrolio è salito di oltre il cinque per cento."
     },
     {
       "etichetta": "Seconda notizia.",
-      "titolo": "Cuba, il papa chiede il dialogo e L'Avana nega un negoziato.",
-      "testo": "Mercoledì papa Leone quattordicesimo ha chiesto un dialogo sincero tra Stati Uniti e Cuba. Lo ha detto al termine dell'udienza generale in Vaticano. È la prima reazione della Santa Sede all'attacco americano di lunedì su L'Avana. Lo stesso giorno il viceministro degli Esteri cubano Carlos Fernández de Cossío ha negato che esista un negoziato con Washington. Ha riconosciuto soltanto contatti tra le due parti. La Svizzera si è detta pronta a mediare, se le verrà chiesto. Il governo tedesco ha detto di non poter concludere che l'attacco rispetti il diritto internazionale."
+      "titolo": "Ucraina, primo giorno di tregua tra accuse reciproche.",
+      "testo": "Giovedì è stato il primo giorno della tregua di quarantotto ore tra Russia e Ucraina. Le due parti si accusano di violazioni lungo il fronte. Mosca ne attribuisce quattrocentoventi a Kiev. Lo stato maggiore ucraino ne conta quasi quattromila da parte russa. Secondo Kiev, dall'inizio della tregua sono morte tre persone. Sempre giovedì le due parti hanno scambiato altri trecentocinquanta prigionieri di guerra ciascuna. La tregua scade venerdì sera. Un'altra è prevista dal sei gennaio, per il Natale ortodosso."
     },
     {
       "etichetta": "Terza notizia.",
-      "titolo": "Sudan ed Etiopia, scontro diplomatico tra Addis Abeba e Londra.",
-      "testo": "Mercoledì il ministro degli Esteri britannico Ed Miliband si è detto preoccupato per l'offensiva delle Forze di supporto rapido nello stato sudanese di Gedaref. Secondo Londra l'offensiva parte dal territorio etiope. Miliband ha chiesto alle Nazioni Unite e all'Unione africana di agire per ridurre la tensione. Il ministero degli Esteri etiope ha risposto che la dichiarazione britannica manca di obiettività. L'Etiopia nega di permettere attacchi dal proprio territorio. Sempre mercoledì il ministro degli Esteri sudanese Mohieldin Salem ha detto di avere prove dell'origine etiope degli attacchi. Ha aggiunto che l'esercito ha neutralizzato il gruppo entrato dal confine."
+      "titolo": "Cuba, Trump conferma l'allarme dei servizi israeliani sui droni.",
+      "testo": "Giovedì Trump ha confermato di aver ricevuto informazioni dei servizi israeliani su droni cubani. Secondo quelle informazioni, i droni potevano colpire la sua residenza di Mar-a-Lago, in Florida. Lo ha detto in un'intervista alla rete televisiva americana NBC. Trump ha minimizzato il pericolo. Secondo l'agenzia Reuters, i servizi americani non avevano verificato in modo indipendente la valutazione israeliana. Trump ha aggiunto che il governo lavora per far rientrare gli americani bloccati a Cuba. Gli Stati Uniti avevano colpito il porto dell'Avana lunedì ventotto dicembre."
     },
     {
       "etichetta": "Quarta notizia.",
-      "titolo": "Arabia Saudita, gli huthi rivendicano attacchi e minacciano i porti del mar Rosso.",
-      "testo": "Nella tarda serata di martedì i ribelli huthi dello Yemen hanno rivendicato quattro attacchi in Arabia Saudita. Gli obiettivi dichiarati sono impianti energetici e l'aeroporto di Abha. Le autorità saudite non hanno confermato. Gli huthi hanno anche chiesto l'evacuazione immediata dei porti sauditi sul mar Rosso, tra cui Gedda e Yanbu. Mercoledì un proiettile ha colpito una nave cisterna presso la raffineria di Jazan. Lo ha riferito l'agenzia britannica per la sicurezza marittima. L'equipaggio è illeso. Gli huthi parlano di ritorsione per i raid della coalizione a guida saudita nello Yemen."
+      "titolo": "Sudan, un drone uccide un operatore di Al Jazeera a Gedaref.",
+      "testo": "Giovedì all'alba un attacco con droni ha colpito un albergo a Gedaref, nel Sudan orientale. È morto Eltayib Hassan, operatore della televisione Al Jazeera. Una rete di medici sudanesi parla di altri due civili uccisi e di diciotto feriti. Fonti militari sudanesi attribuiscono l'attacco alle Forze di supporto rapido. I paramilitari non hanno commentato. Il ministero degli Esteri sudanese sostiene che i droni siano partiti dal territorio etiope. L'Etiopia ha sempre negato di sostenere i paramilitari. Il Comitato per la protezione dei giornalisti ha chiesto un'indagine indipendente."
     },
     {
       "etichetta": "Quinta notizia.",
-      "titolo": "Libano, un drone israeliano colpisce un autobus a Tripoli.",
-      "testo": "Mercoledì un drone israeliano ha attaccato un autobus con targa siriana a Tripoli, nel nord del Libano. Non risultano feriti. L'esercito israeliano sostiene che il mezzo trasportava armi dalla Siria destinate a Hezbollah. Hezbollah ha smentito. L'esercito libanese ha detto che una prima ispezione non ha trovato armi né munizioni. Due cittadini siriani sono stati fermati per essere interrogati. Gli attacchi israeliani su Tripoli sono rari."
+      "titolo": "Libano, termina il mandato dei caschi blu dopo quarantotto anni.",
+      "testo": "Giovedì è scaduto il mandato della forza di pace delle Nazioni Unite nel sud del Libano. La missione, nota con la sigla UNIFIL, era presente dal millenovecentosettantotto. Conta circa settemilacinquecento effettivi. Il ritiro dovrà concludersi entro la fine del duemilaventisette. Nel frattempo i caschi blu svolgeranno solo compiti limitati. Il segretario generale António Guterres ha reso omaggio alla missione. Ha chiesto la fine delle ostilità e il ritiro delle forze israeliane dal territorio libanese. Giovedì si è concluso anche il mandato di Guterres."
     },
     {
       "etichetta": "Sesta notizia.",
-      "titolo": "Taiwan, il Pentagono pubblica il rapporto annuale sulle forze armate cinesi.",
-      "testo": "Martedì il dipartimento della Difesa americano ha pubblicato il rapporto annuale sulla potenza militare cinese. Secondo il documento, Pechino sviluppa opzioni per prendere Taiwan con la forza, se lo riterrà necessario. Nel duemilaventicinque la Cina ha condotto esercitazioni che simulavano un blocco dell'isola. Il rapporto le definisce le esercitazioni a fuoco più vicine a Taiwan dal millenovecentonovantasei. Nello stesso anno il Pentagono ha contato circa tremilaottocento rilevamenti di aerei militari cinesi nella zona di difesa aerea di Taiwan. Il documento precisa che gli Stati Uniti non cercano lo scontro con la Cina."
+      "titolo": "Taiwan, i discorsi di Capodanno di Xi e di Lai.",
+      "testo": "Giovedì sera il presidente cinese Xi Jinping ha invitato i taiwanesi a sostenere la riunificazione con la Cina. Lo ha detto nel discorso di fine anno, senza indicare tempi né modalità. Venerdì mattina il presidente di Taiwan Lai Ching-te ha tenuto il suo discorso di Capodanno. Ha chiesto la pace con Pechino e il mantenimento dello status quo. Ha aggiunto che Taiwan deve rafforzare la difesa davanti alle crescenti minacce cinesi."
     }
   ],
-  "chiusura": "Questo era il brief di oggi su conflitti e geopolitica. Buona giornata e buon anno."
+  "chiusura": "Questo era il brief di oggi su conflitti e geopolitica. Buona giornata."
 }
