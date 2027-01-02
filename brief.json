@@ -1,36 +1,36 @@
 {
-  "data": "2027-01-01",
-  "apertura": "Buongiorno e buon anno. Oggi è venerdì primo gennaio duemilaventisette. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
+  "data": "2027-01-02",
+  "apertura": "Buongiorno. Oggi è sabato due gennaio duemilaventisette. Ecco le sei notizie più rilevanti su conflitti e geopolitica.",
   "notizie": [
     {
       "etichetta": "Prima notizia.",
-      "titolo": "Iran, Teheran si dice pronta alla guerra mentre Trump valuta nuovi attacchi.",
-      "testo": "Giovedì il ministro degli Esteri iraniano Abbas Araghchi ha detto che l'Iran è pronto alla guerra più che in passato. Ha parlato a Minab, sul luogo di una scuola femminile bombardata all'inizio del conflitto. Ha avvertito che nuovi attacchi metterebbero a rischio l'intera regione. Mercoledì il presidente americano Donald Trump aveva discusso le opzioni militari con i suoi consiglieri in Florida. Giovedì Trump ha detto che non c'è nulla di imminente. Non ha però escluso nuovi attacchi. Il Qatar e l'Oman stanno conducendo nuovi colloqui di mediazione. Giovedì il prezzo del petrolio è salito di oltre il cinque per cento."
+      "titolo": "Iran, Stati Uniti e Israele lanciano un nuovo attacco su vasta scala.",
+      "testo": "Nella notte tra venerdì e sabato Stati Uniti e Israele hanno lanciato un nuovo attacco congiunto contro l'Iran. Esplosioni sono state segnalate a Teheran, a Mashhad e in altre città. Tra gli obiettivi c'era la Guida suprema Mojtaba Khamenei, che si trovava a Mashhad. La sua sorte non è confermata. Israele afferma di aver colpito comandanti militari, siti di lancio dei missili e difese aeree. Il presidente americano Donald Trump ha annunciato l'operazione sui social. Ha minacciato di distruggere le infrastrutture energetiche iraniane se Teheran colpirà quelle della regione. Giovedì Trump aveva detto che non c'era nulla di imminente."
     },
     {
       "etichetta": "Seconda notizia.",
-      "titolo": "Ucraina, primo giorno di tregua tra accuse reciproche.",
-      "testo": "Giovedì è stato il primo giorno della tregua di quarantotto ore tra Russia e Ucraina. Le due parti si accusano di violazioni lungo il fronte. Mosca ne attribuisce quattrocentoventi a Kiev. Lo stato maggiore ucraino ne conta quasi quattromila da parte russa. Secondo Kiev, dall'inizio della tregua sono morte tre persone. Sempre giovedì le due parti hanno scambiato altri trecentocinquanta prigionieri di guerra ciascuna. La tregua scade venerdì sera. Un'altra è prevista dal sei gennaio, per il Natale ortodosso."
+      "titolo": "L'Iran risponde con missili su Israele e sui Paesi del Golfo.",
+      "testo": "Dopo l'attacco, l'Iran ha lanciato più ondate di missili contro Israele. Le sirene hanno suonato in tutto il Paese. I Guardiani della rivoluzione dicono di aver preso di mira anche basi americane nella regione. L'Arabia Saudita ha riferito di aver abbattuto cinque missili balistici. Anche la Giordania ha intercettato missili. Il Kuwait ha attivato le difese aeree. A Dubai i detriti di un'intercettazione sono caduti su un edificio. Un cittadino indiano è morto e due persone sono rimaste ferite."
     },
     {
       "etichetta": "Terza notizia.",
-      "titolo": "Cuba, Trump conferma l'allarme dei servizi israeliani sui droni.",
-      "testo": "Giovedì Trump ha confermato di aver ricevuto informazioni dei servizi israeliani su droni cubani. Secondo quelle informazioni, i droni potevano colpire la sua residenza di Mar-a-Lago, in Florida. Lo ha detto in un'intervista alla rete televisiva americana NBC. Trump ha minimizzato il pericolo. Secondo l'agenzia Reuters, i servizi americani non avevano verificato in modo indipendente la valutazione israeliana. Trump ha aggiunto che il governo lavora per far rientrare gli americani bloccati a Cuba. Gli Stati Uniti avevano colpito il porto dell'Avana lunedì ventotto dicembre."
+      "titolo": "Ucraina, finita la tregua di Capodanno.",
+      "testo": "Venerdì sera è scaduta la tregua di quarantotto ore tra Russia e Ucraina, mediata dagli Stati Uniti. Subito dopo la scadenza, a Kiev sono tornate a suonare le sirene antimissile. Secondo lo stato maggiore ucraino, durante la tregua gli attacchi russi hanno ucciso sei persone. I feriti sono quindici. Kiev attribuisce a Mosca oltre cinquemila violazioni. Mosca ne attribuisce a Kiev oltre quattromila. Una nuova tregua è prevista dal sei all'otto gennaio, per il Natale ortodosso."
     },
     {
       "etichetta": "Quarta notizia.",
-      "titolo": "Sudan, un drone uccide un operatore di Al Jazeera a Gedaref.",
-      "testo": "Giovedì all'alba un attacco con droni ha colpito un albergo a Gedaref, nel Sudan orientale. È morto Eltayib Hassan, operatore della televisione Al Jazeera. Una rete di medici sudanesi parla di altri due civili uccisi e di diciotto feriti. Fonti militari sudanesi attribuiscono l'attacco alle Forze di supporto rapido. I paramilitari non hanno commentato. Il ministero degli Esteri sudanese sostiene che i droni siano partiti dal territorio etiope. L'Etiopia ha sempre negato di sostenere i paramilitari. Il Comitato per la protezione dei giornalisti ha chiesto un'indagine indipendente."
+      "titolo": "Gaza, il giorno con più vittime dall'insediamento del nuovo governo israeliano.",
+      "testo": "Venerdì gli attacchi israeliani nella Striscia di Gaza hanno ucciso almeno quindici persone, secondo i soccorritori palestinesi. Altri bilanci arrivano a venti morti. Sette vittime appartenevano alla stessa famiglia. Sono morte nella loro casa nel quartiere di Tuffah, a Gaza città. Tra loro c'erano due bambini. È il bilancio giornaliero più alto da quando Gadi Eisenkot è primo ministro di Israele. Eisenkot è in carica dal dieci dicembre."
     },
     {
       "etichetta": "Quinta notizia.",
-      "titolo": "Libano, termina il mandato dei caschi blu dopo quarantotto anni.",
-      "testo": "Giovedì è scaduto il mandato della forza di pace delle Nazioni Unite nel sud del Libano. La missione, nota con la sigla UNIFIL, era presente dal millenovecentosettantotto. Conta circa settemilacinquecento effettivi. Il ritiro dovrà concludersi entro la fine del duemilaventisette. Nel frattempo i caschi blu svolgeranno solo compiti limitati. Il segretario generale António Guterres ha reso omaggio alla missione. Ha chiesto la fine delle ostilità e il ritiro delle forze israeliane dal territorio libanese. Giovedì si è concluso anche il mandato di Guterres."
+      "titolo": "Cuba, Trump riattiva una legge anticomunista della Guerra fredda.",
+      "testo": "Giovedì Trump ha firmato un memorandum sui legami con il governo cubano. Chiede al ministro della Giustizia di valutare l'uso di una legge anticomunista del millenovecentocinquantaquattro. La legge potrebbe essere applicata a persone e organizzazioni legate all'Avana. Il testo non indica nomi. Il governo cubano si dice disponibile a un dialogo serio e rispettoso con Washington. Precisa però che al momento non c'è alcun negoziato. Gli Stati Uniti avevano colpito il porto dell'Avana lunedì ventotto dicembre."
     },
     {
       "etichetta": "Sesta notizia.",
-      "titolo": "Taiwan, i discorsi di Capodanno di Xi e di Lai.",
-      "testo": "Giovedì sera il presidente cinese Xi Jinping ha invitato i taiwanesi a sostenere la riunificazione con la Cina. Lo ha detto nel discorso di fine anno, senza indicare tempi né modalità. Venerdì mattina il presidente di Taiwan Lai Ching-te ha tenuto il suo discorso di Capodanno. Ha chiesto la pace con Pechino e il mantenimento dello status quo. Ha aggiunto che Taiwan deve rafforzare la difesa davanti alle crescenti minacce cinesi."
+      "titolo": "Pakistan, diciotto soldati uccisi nel Belucistan.",
+      "testo": "Giovedì l'esercito del Pakistan ha annunciato la morte di diciotto soldati nella provincia del Belucistan. Gli scontri sono avvenuti nel distretto di Noshki, vicino al confine con l'Afghanistan. Secondo i militari, i miliziani hanno attaccato un posto di frontiera con piccoli droni armati. L'esercito afferma di aver ucciso ventitré miliziani. I separatisti dell'Esercito di liberazione del Belucistan hanno rivendicato attacchi contro due postazioni militari."
     }
   ],
   "chiusura": "Questo era il brief di oggi su conflitti e geopolitica. Buona giornata."
